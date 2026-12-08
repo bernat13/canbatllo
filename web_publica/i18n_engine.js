@@ -74,6 +74,9 @@
       params.set('lang', lang);
       a.setAttribute('href', `${path}?${params.toString()}`);
     });
+    document.querySelectorAll('a[href*="Guion_Visita_Guiada_Can_Batllo"]').forEach((a) => {
+      a.setAttribute('href', `assets/docs/Guion_Visita_Guiada_Can_Batllo_${lang}.pdf`);
+    });
   }
 
   function applyTranslations(lang) {
