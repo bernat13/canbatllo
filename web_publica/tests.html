@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tests Interactivos y Certificado PDF · Fábrica Original de Can Batlló</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-i18n-title="test.pageTitle">
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-badge">🏭</div>
+        <div class="brand-text">
+          <span class="brand-title" data-i18n="common.brandTitle">Can Batlló · Historia y 3D</span>
+          <span class="brand-sub" data-i18n="common.brandSub">La Bordeta · Sants-Montjuïc, Barcelona</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Secciones del proyecto">
+        <a href="index.html" data-i18n="common.navHome">Inicio</a>
+        <a href="historia.html" data-i18n="common.navHistory">Historia</a>
+        <a href="realidad-virtual.html" data-i18n="common.navVr">Realidad Virtual</a>
+        <a href="maqueta-3d.html" data-i18n="common.navModel">Maqueta 3D</a>
+        <a href="tests.html" class="active" data-i18n="common.navTests">Tests</a>
+        <a href="ruta-memoria.html" data-i18n="common.navRoute">Ruta y Memoria</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow" data-i18n="test.eyebrow">Evaluación Interactiva · Historia, Arquitectura 3D y Visita VR</span>
+      <h1 data-i18n="test.h1">Tests Interactivos y <em>Certificado en PDF</em></h1>
+      <p data-i18n="test.lead">
+        Pon a prueba lo aprendido sobre la historia industrial de Can Batlló y la visita virtual. Cada intento baraja
+        preguntas y respuestas; al finalizar podrás revisar tus aciertos y generar un certificado imprimible en PDF con código de verificación.
+      </p>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="container">
+      <div class="eval-tabs" role="tablist" aria-label="Tipo de test">
+        <button class="eval-tab-btn active" data-eval-tab="lectura" role="tab" data-i18n="test.tab1">📖 Test de Historia y Arquitectura (por niveles)</button>
+        <button class="eval-tab-btn" data-eval-tab="postvisita" role="tab" data-i18n="test.tab2">🥽 Test Post-Visita Realidad Virtual</button>
+      </div>
+
+      <div id="eval-panel-lectura" class="quiz-shell">
+        <div class="quiz-meta-bar">
+          <div>
+            <h3 style="margin:0;font-family:var(--font-serif);font-size:1.35rem" data-i18n="test.p1h">📖 Test de Comprensión Histórica (8 preguntas)</h3>
+            <p style="margin:0.2rem 0 0;font-size:0.86rem;color:var(--ink-muted)" data-i18n="test.p1s">Elige tu nivel y pulsa <strong>Iniciar Test</strong>.</p>
+          </div>
+          <div class="level-pills" role="tablist" aria-label="Nivel del test">
+            <button class="level-pill active" data-quiz-level="eso12" role="tab" data-i18n="common.lv1">🌱 1º – 2º ESO</button>
+            <button class="level-pill" data-quiz-level="eso34" role="tab" data-i18n="common.lv2">🧭 3º – 4º ESO</button>
+            <button class="level-pill" data-quiz-level="bach" role="tab" data-i18n="common.lv3">🎓 Bachillerato / Divulgación</button>
+          </div>
+        </div>
+        <div id="rq-stage"></div>
+      </div>
+
+      <div id="eval-panel-postvisita" class="quiz-shell" style="display:none">
+        <div class="quiz-meta-bar">
+          <div>
+            <h3 style="margin:0;font-family:var(--font-serif);font-size:1.35rem" data-i18n="test.p2h">🥽 Test Post-Visita de la Experiencia VR</h3>
+            <p style="margin:0.2rem 0 0;font-size:0.86rem;color:var(--ink-muted)" data-i18n="test.p2s">Comprueba los detalles arquitectónicos observados durante el recorrido 1:1 por la fábrica.</p>
+          </div>
+          <span class="quiz-progress-pill" data-i18n="test.p2pill">6 preguntas · Visita VR</span>
+        </div>
+        <div id="pv-stage"></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-next-strip">
+    <div class="container page-next-inner">
+      <a class="btn" style="background:#fff;color:var(--ink-dark);border-color:var(--border-light)" href="maqueta-3d.html" data-i18n="test.prev">← Maqueta 3D</a>
+      <a class="btn btn-primary" href="ruta-memoria.html" data-i18n="test.next">Siguiente: Ruta Patrimonial y Memoria Viva →</a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container footer-bottom" style="margin-top:0;border-top:none;padding-top:0">
+      <span data-i18n="test.f1">Fábrica Original de Can Batlló (1880–1912) · Evaluación Formativa</span>
+      <span data-i18n="test.f2">Certificado verificable 100 % en navegador</span>
+    </div>
+  </footer>
+
+  <script src="i18n_ca.js"></script>
+  <script src="i18n_eu.js"></script>
+  <script src="i18n_gl.js"></script>
+  <script src="i18n_en.js"></script>
+  <script src="i18n_engine.js"></script>
+  <script src="tests.js"></script>
+</body>
+</html>

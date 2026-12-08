@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Historia y Arquitectura · Fábrica Original de Can Batlló (1880–Hoy)</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-i18n-title="hist.pageTitle">
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-badge">🏭</div>
+        <div class="brand-text">
+          <span class="brand-title" data-i18n="common.brandTitle">Can Batlló · Historia y 3D</span>
+          <span class="brand-sub" data-i18n="common.brandSub">La Bordeta · Sants-Montjuïc, Barcelona</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Secciones del proyecto">
+        <a href="index.html" data-i18n="common.navHome">Inicio</a>
+        <a href="historia.html" class="active" data-i18n="common.navHistory">Historia</a>
+        <a href="realidad-virtual.html" data-i18n="common.navVr">Realidad Virtual</a>
+        <a href="maqueta-3d.html" data-i18n="common.navModel">Maqueta 3D</a>
+        <a href="tests.html" data-i18n="common.navTests">Tests</a>
+        <a href="ruta-memoria.html" data-i18n="common.navRoute">Ruta y Memoria</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow" data-i18n="hist.eyebrow">Historia Industrial, Social y Arquitectónica · 1820 – Hoy</span>
+      <h1 data-i18n="hist.h1">De <em>Can Mangala</em> a la gran fábrica textil y al <em>Bloc 11</em></h1>
+      <p data-i18n="hist.lead">
+        Más de ciento cuarenta años de historia condensados en ocho hectáreas de ladrillo visto: la saga textil de los Batlló,
+        el trabajo femenino de La Bordeta, la colectivización de 1936, la etapa de Muñoz Ramonet, la Ciutat dels Oficis y la recuperación vecinal.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <!-- Selector interactivo por nivel -->
+      <div class="history-level-box">
+        <div class="level-header">
+          <h3 style="margin:0" data-i18n="hist.lvTitle">📚 Historia adaptada a tu nivel</h3>
+          <div class="level-pills" role="tablist" aria-label="Nivel de explicación histórica">
+            <button class="level-pill active" data-hist-level="eso12" role="tab" data-i18n="common.lv1">🌱 1º – 2º ESO</button>
+            <button class="level-pill" data-hist-level="eso34" role="tab" data-i18n="common.lv2">🧭 3º – 4º ESO</button>
+            <button class="level-pill" data-hist-level="bach" role="tab" data-i18n="common.lv3">🎓 Bachillerato / Divulgación</button>
+          </div>
+        </div>
+        <div id="history-adapted-content" class="history-stage-grid"></div>
+      </div>
+
+      <!-- Aclaración histórica clave -->
+      <div class="card-white" style="margin-bottom:2.4rem;border-left:5px solid var(--brick)">
+        <h3 style="margin:0 0 0.55rem;font-family:var(--font-serif);font-size:1.35rem" data-i18n="hist.clarTitle">🧭 No confundir: las dos grandes fábricas Batlló y la Casa Batlló</h3>
+        <p style="margin:0;font-size:0.91rem;color:var(--ink-muted)" data-i18n="hist.clarBody">
+          La saga textil procedente de <strong>Olot</strong> (1825) dejó tres hitos inseparables en Barcelona que a menudo se confunden:
+          <strong>1) La fábrica de la calle Urgell (1870)</strong>, levantada por <em>Batlló Hermanos</em> con bóvedas de Rafael Guastavino en Les Corts, cerró en 1889 tras fuertes conflictos laborales y se convirtió en 1908 en la actual <strong>Escola Industrial</strong>.
+          <strong>2) Can Batlló de La Bordeta (1878–1880)</strong> —la fábrica reconstruida en este proyecto—, fundada en solitario por <strong>Joan Batlló i Barrera</strong> con proyecto de <strong>Juan Antonio Molinero</strong> junto al Canal de la Infanta, y continuada por <em>Sobrinos de Juan Batlló</em>.
+          <strong>3) La Casa Batlló (1905)</strong> en Passeig de Gràcia, encargada a Antoni Gaudí por otro miembro de la familia, Josep Batlló Casanovas, cuando parte de la saga pasó del textil al negocio inmobiliario.
+        </p>
+      </div>
+
+      <!-- Cronología completa -->
+      <h3 style="font-family:var(--font-serif);font-size:1.55rem;margin:0 0 1.1rem" data-i18n="hist.tlTitle">⏳ Cronología histórica (1820 – Hoy)</h3>
+      <div class="timeline">
+        <article class="tl-item">
+          <div class="tl-year">1820</div>
+          <h4 data-i18n="hist.tl1t">El Canal de la Infanta</h4>
+          <p data-i18n="hist.tl1p">Se inaugura el canal de 17 km desde el Llobregat. Transforma los secanos de La Bordeta en huertos fértiles y ofrece el agua clave para la futura industrialización textil.</p>
+        </article>
+        <article class="tl-item">
+          <div class="tl-year">1878–1880</div>
+          <h4 data-i18n="hist.tl2t">Fundación de Can Batlló</h4>
+          <p data-i18n="hist.tl2p">En enero de 1878 Joan Batlló compra 5 mujades de la finca <em>Can Mangala</em>. Juan Antonio Molinero firma el proyecto en marzo (muro perimetral de 2,45 m). En 1880 arranca la producción.</p>
+        </article>
+        <article class="tl-item">
+          <div class="tl-year">1883–1892</div>
+          <h4 data-i18n="hist.tl3t">Estampación y Medalla de 1888</h4>
+          <p data-i18n="hist.tl3p">Se añade la sección de estampación y aprestos (1883). En la Exposición Universal de 1888 gana la Medalla de Plata. En 1892 muere Joan Batlló y heredan sus sobrinos Romà y Domènec.</p>
+        </article>
+        <article class="tl-item">
+          <div class="tl-year">1912–1926</div>
+          <h4 data-i18n="hist.tl4t">Plano 1:500 y 48 horas</h4>
+          <p data-i18n="hist.tl4p">El plano de 1912 documenta las Calles de los 5 Continentes, la vía férrea y los huertos. En 1919 la jornada laboral baja de 65 a 48 horas semanales. En 1926 nace <em>Sobrinos de Juan Batlló SA</em>.</p>
+        </article>
+        <article class="tl-item">
+          <div class="tl-year">1936–1943</div>
+          <h4 data-i18n="hist.tl5t">Colectivización y Muñoz Ramonet</h4>
+          <p data-i18n="hist.tl5p">Durante la Guerra Civil un comité obrero colectiviza y gestiona la fábrica. En 1943 Julio Muñoz Ramonet compra Can Batlló por 28 millones de pesetas y la integra en UNITESA.</p>
+        </article>
+        <article class="tl-item">
+          <div class="tl-year">1964–2011</div>
+          <h4 data-i18n="hist.tl6t">Ciutat dels Oficis y Bloc 11</h4>
+          <p data-i18n="hist.tl6p">Cierra el textil en 1964 y se trocea en ~700 pequeños talleres. El PGM de 1976 califica el suelo como parque y equipamientos; tras 35 años de lucha, el 11 de junio de 2011 los vecinos abren el Bloc 11.</p>
+        </article>
+      </div>
+
+      <!-- Oficios y protagonismo femenino -->
+      <h3 style="font-family:var(--font-serif);font-size:1.55rem;margin:0 0 1.1rem" data-i18n="hist.rolesTitle">👥 Los oficios de la fábrica y el protagonismo de las mujeres</h3>
+      <div class="roles-grid">
+        <article class="role-card women">
+          <span class="role-badge" data-i18n="hist.r1b">80 % de las mujeres solteras (1953) · Nau Central</span>
+          <h4 data-i18n="hist.r1t">Tejedoras e Hiladoras de Algodón</h4>
+          <p data-i18n="hist.r1p">El <em>Inventari de Can Batlló</em> destaca el papel determinante del trabajo femenino: en 1953 cuatro de cada cinco mujeres solteras de La Bordeta trabajaban en Can Batlló atendiendo los 700 telares mecánicos y las continuas de hilar entre el estruendo constante de las lanzaderas.</p>
+        </article>
+        <article class="role-card">
+          <span class="role-badge" data-i18n="hist.r2b">Central de Vapor · Chimenea de 35 m</span>
+          <h4 data-i18n="hist.r2t">Fogoneros, Maquinistas y Electricistas</h4>
+          <p data-i18n="hist.r2p">Alimentaban las calderas de carbón que movían el gran volante de inercia de vapor y la pionera central eléctrica propia del recinto, transmitiendo fuerza motriz a todas las naves mediante embarrados y correas.</p>
+        </article>
+        <article class="role-card">
+          <span class="role-badge" data-i18n="hist.r3b">Naves Sur y Nave de Gran Via · 1883</span>
+          <h4 data-i18n="hist.r3t">Blanqueadores, Tintoreros y Estampadores</h4>
+          <p data-i18n="hist.r3p">Aprovechando el caudal del Canal de la Infanta, preparaban baños de blanqueo, tintes y cilindros grabados de estampación que otorgaron fama internacional a los géneros blancos y estampados de Joan Batlló.</p>
+        </article>
+        <article class="role-card">
+          <span class="role-badge" data-i18n="hist.r4b">1964–2010 · Más de 200 talleres</span>
+          <h4 data-i18n="hist.r4t">La «Ciutat dels Oficis»</h4>
+          <p data-i18n="hist.r4p">Tras el cierre textil de 1964, las naves acogieron un ecosistema productivo único de carpinteros, herreros, imprentas, mecánicos, tapiceros y artesanos que mantuvieron viva la actividad del recinto durante cuatro décadas.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Planos históricos y cartografía -->
+  <section class="alt">
+    <div class="container">
+      <div class="sec-header">
+        <div class="sec-tag" data-i18n="hist.mapTag">Planos Históricos y Cartografía · Fuentes Primarias (1820–2006)</div>
+        <h2 data-i18n="hist.mapTitle">Planos de la fábrica original y evolución urbana de La Bordeta</h2>
+        <p data-i18n="hist.mapSub">
+          Documentación planimétrica original extraída del <em>Inventari de Can Batlló. Teixint una història col·lectiva</em>
+          (coord. LaCol, Secretariat d'Entitats de Sants, Hostafrancs i la Bordeta, 2013 · ISBN 978-84-616-8186-0).
+          Pulsa sobre cualquier plano para abrirlo a tamaño completo y contrastar cada nave y calle.
+        </p>
+      </div>
+
+      <figure class="card-white" style="margin:0 0 1.6rem;padding:1.25rem">
+        <a href="assets/img/plano_1912_can_batllo.jpg" target="_blank" rel="noopener">
+          <img src="assets/img/plano_1912_can_batllo.jpg" alt="Plano histórico Planta Baja de la fábrica Sobrinos de Juan Batlló (1912, escala 1:500)" style="width:100%;border-radius:10px;border:1px solid var(--border-light)" />
+        </a>
+        <figcaption style="margin-top:0.9rem;font-size:0.87rem;color:var(--ink-muted)" data-i18n="hist.plan1912cap">
+          <strong style="color:var(--ink-dark)">Plano de Planta Baja de Can Batlló (1912 · Escala original 1:500)</strong> —
+          <em>«Fábrica de hilados, tejidos y estampados de algodón situada en Barcelona (Sans) de propiedad de la razón social Sobrinos de Juan Batlló»</em>.
+          Muestra el levantamiento completo de las naves numeradas (#1–64), las <strong>Calles de los Cinco Continentes</strong> (África, Oceanía, Europa, América y Asia),
+          las <strong>curvas de la vía férrea interior</strong> con salida al ferrocarril de la derecha (línea de la Magòria), la ubicación exacta de la <strong>chimenea</strong> y la franja inferior de <strong>huertos</strong>.<br />
+          <span style="font-size:0.8rem;color:var(--brick-dark);font-weight:600">Fuente: Arxiu Municipal del Districte de Sants-Montjuïc (AMDSM) · Reproducido en <em>Inventari de Can Batlló</em>, pág. 38.</span>
+        </figcaption>
+      </figure>
+
+      <div class="photo-mosaic">
+        <figure class="mosaic-card">
+          <a href="assets/img/mapa_canal_infanta.jpg" target="_blank" rel="noopener">
+            <img src="assets/img/mapa_canal_infanta.jpg" alt="Mapa histórico del Real Canal de la Infanta (escala 1:30.000) con detalle de La Bordeta" />
+          </a>
+          <figcaption class="mosaic-caption">
+            <strong data-i18n="hist.mp1t">Real Canal de la Infanta (1820 · Esc. 1:30.000)</strong>
+            <span data-i18n="hist.mp1s">Trazado de 17 km desde el Llobregat con detalle de <em>Bordeta</em> y <em>Salto Bordeta</em>. Fuente: Mariano Tomás y Barba – Institut Cartogràfic de Catalunya (<em>Inventari</em>, pág. 44).</span>
+          </figcaption>
+        </figure>
+        <figure class="mosaic-card">
+          <a href="assets/img/plano_parcelacions_bordeta.jpg" target="_blank" rel="noopener">
+            <img src="assets/img/plano_parcelacions_bordeta.jpg" alt="Plano de parcelaciones históricas y urbanización de La Bordeta entre 1829 y 1887" />
+          </a>
+          <figcaption class="mosaic-caption">
+            <strong data-i18n="hist.mp2t">Parcelaciones de La Bordeta (1829–1887)</strong>
+            <span data-i18n="hist.mp2s">Origen de las primeras calles menestrales y fincas agrícolas en torno a Can Mangala. Fuente: Jordi Ortega / LaCol (<em>Inventari</em>, pág. 33).</span>
+          </figcaption>
+        </figure>
+        <figure class="mosaic-card">
+          <a href="assets/img/plano_pgm_2006.jpg" target="_blank" rel="noopener">
+            <img src="assets/img/plano_pgm_2006.jpg" alt="Plano de la modificación urbanística del PGM de Can Batlló-Magòria de 2006 (Batlle i Roig)" />
+          </a>
+          <figcaption class="mosaic-caption">
+            <strong data-i18n="hist.mp3t">Modificación PGM Can Batlló-Magòria (2006)</strong>
+            <span data-i18n="hist.mp3s">Identifica la conservación de la Gran Nau Central (1 / Bloc 8), naves catalogadas (4) y zonas verdes. Fuente: Batlle i Roig / LaCol (<em>Inventari</em>, pág. 125).</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galería fotográfica completa de archivo -->
+  <section>
+    <div class="container">
+      <div class="sec-header">
+        <div class="sec-tag" data-i18n="hist.galTag">Archivo Fotográfico Histórico (1896–2013)</div>
+        <h2 data-i18n="hist.galTitle">Fotografías reales de la fábrica, sus interiores y sus trabajadoras</h2>
+        <p data-i18n="hist.galSub">Selección de fotografías históricas y contemporáneas recogidas en el <em>Inventari de Can Batlló</em> (pulsa en cualquier imagen para verla ampliada):</p>
+      </div>
+
+      <div class="photo-mosaic">
+        <figure class="mosaic-card">
+          <a href="assets/img/foto_aerea_1930.jpg" target="_blank" rel="noopener">
+            <img src="assets/img/foto_aerea_1930.jpg" alt="Vista aérea histórica de Can Batlló en los años 1930" />
+          </a>
+          <figcaption class="mosaic-caption">
+            <strong data-i18n="hist.g1t">Vista Aérea de Can Batlló (años 1930)</strong>
+            <span data-i18n="hist.g1s">Gran Nau Central con claraboya, chimenea de 35 m, Nave gemela de Gran Via y huertos. Fuente: AMDSM (<em>Inventari</em>, pág. 39).</span>
+          </figcaption>
+        </figure>
+        <figure class="mosaic-card">
+          <a href="assets/img/foto_interior_1896_maquinas.jpg" target="_blank" rel="noopener">
+            <img src="assets/img/foto_interior_1896_maquinas.jpg" alt="Cuadro de aguas y estampados de Can Batlló en 1896" />
+          </a>
+          <figcaption class="mosaic-caption">
+            <strong data-i18n="hist.g2t">Cuadro de Aguas y Estampados (1896)</strong>
+            <span data-i18n="hist.g2s">Maquinaria hidráulica y de estampación original. Fuente: Fondo Fernando Batlló Canadell – Arxiu Municipal de Sants (<em>Inventari</em>, pág. 43).</span>
+          </figcaption>
+        </figure>
+        <figure class="mosaic-card">
+          <a href="assets/img/foto_interior_1896_aprestos.jpg" target="_blank" rel="noopener">
+            <img src="assets/img/foto_interior_1896_aprestos.jpg" alt="Sección de aprestos y estampados de Can Batlló en 1896" />
+          </a>
+          <figcaption class="mosaic-caption">
+            <strong data-i18n="hist.g3t">Sección de Aprestos y Embarrados (1896)</strong>
+            <span data-i18n="hist.g3s">Cerchas de madera, ejes aéreos de transmisión y poleas. Fuente: Fondo Fernando Batlló Canadell – AMS (<em>Inventari</em>, pág. 43).</span>
+          </figcaption>
+        </figure>
+        <figure class="mosaic-card">
+          <a href="assets/img/foto_mossen_amadeu_1962.jpg" target="_blank" rel="noopener">
+            <img src="assets/img/foto_mossen_amadeu_1962.jpg" alt="Can Batlló desde Carrer de Mossèn Amadeu Oller en abril de 1962" />
+          </a>
+          <figcaption class="mosaic-caption">
+            <strong data-i18n="hist.g4t">C/ Mossèn Amadeu Oller (abril 1962)</strong>
+            <span data-i18n="hist.g4s">Volumetría exterior de ladrillo y cubiertas industriales en La Bordeta. Fuente: AMDSM (<em>Inventari</em>, pág. 37).</span>
+          </figcaption>
+        </figure>
+        <figure class="mosaic-card">
+          <a href="assets/img/foto_obreras_1963.jpg" target="_blank" rel="noopener">
+            <img src="assets/img/foto_obreras_1963.jpg" alt="Trabajadoras de Can Batlló en la calle interior de la fábrica en 1963" />
+          </a>
+          <figcaption class="mosaic-caption">
+            <strong data-i18n="hist.g5t">Trabajadoras de Can Batlló (1963)</strong>
+            <span data-i18n="hist.g5s">Memoria viva del trabajo femenino entre las fachadas de arcos rebajados. Fuente: AMDSM / <em>Inventari</em>, pág. 123.</span>
+          </figcaption>
+        </figure>
+        <figure class="mosaic-card">
+          <a href="assets/img/foto_calle_chimenea.jpg" target="_blank" rel="noopener">
+            <img src="assets/img/foto_calle_chimenea.jpg" alt="Calle interior de Can Batlló con la chimenea de 35 metros al fondo" />
+          </a>
+          <figcaption class="mosaic-caption">
+            <strong data-i18n="hist.g6t">Calle Interior y Chimenea de 35 m</strong>
+            <span data-i18n="hist.g6s">Ladrillo visto, arcos rebajados, zócalos de mortero y tendidos aéreos. Fuente: Xavi Corbella (<em>Inventari</em>, pág. 57).</span>
+          </figcaption>
+        </figure>
+        <figure class="mosaic-card">
+          <a href="assets/img/foto_calle_bloques.jpg" target="_blank" rel="noopener">
+            <img src="assets/img/foto_calle_bloques.jpg" alt="Calle entre Bloque Dos y Bloque Ocho con placas esmaltadas y teja árabe" />
+          </a>
+          <figcaption class="mosaic-caption">
+            <strong data-i18n="hist.g7t">Bloque Dos y Bloque Ocho</strong>
+            <span data-i18n="hist.g7s">Placas esmaltadas originales, teja árabe en las alas laterales y puentes de tuberías. Fuente: Xavi Corbella (<em>Inventari</em>, pág. 59).</span>
+          </figcaption>
+        </figure>
+        <figure class="mosaic-card">
+          <a href="assets/img/foto_torre_agua.jpg" target="_blank" rel="noopener">
+            <img src="assets/img/foto_torre_agua.jpg" alt="Torre del depósito de agua y subestación eléctrica en Can Batlló" />
+          </a>
+          <figcaption class="mosaic-caption">
+            <strong data-i18n="hist.g8t">Torre del Depósito de Agua y Subestación</strong>
+            <span data-i18n="hist.g8s">Infraestructura hidráulica de hormigón y nave eléctrica de ladrillo. Fuente: Xavi Corbella (<em>Inventari</em>, pág. 59).</span>
+          </figcaption>
+        </figure>
+        <figure class="mosaic-card">
+          <a href="assets/img/foto_aerea_sant_medir.jpg" target="_blank" rel="noopener">
+            <img src="assets/img/foto_aerea_sant_medir.jpg" alt="Vista aérea de Can Batlló desde el campanario de Sant Medir en octubre de 2013" />
+          </a>
+          <figcaption class="mosaic-caption">
+            <strong data-i18n="hist.g9t">Desde el Campanario de Sant Medir (2013)</strong>
+            <span data-i18n="hist.g9s">Contraste entre la Gran Nau Central (Bloc 8), el Bloc 11 y el Carrer de l'Onze de Juny. Fuente: LaCol (<em>Inventari</em>, pág. 110).</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-next-strip">
+    <div class="container page-next-inner">
+      <a class="btn" style="background:#fff;color:var(--ink-dark);border-color:var(--border-light)" href="index.html" data-i18n="hist.prev">← Volver al Inicio</a>
+      <a class="btn btn-blue" href="realidad-virtual.html" data-i18n="hist.next">Siguiente: Visita en Realidad Virtual →</a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container footer-bottom" style="margin-top:0;border-top:none;padding-top:0">
+      <span data-i18n="hist.f1">Fábrica Original de Can Batlló (1880–1912) · La Bordeta, Barcelona</span>
+      <span data-i18n="hist.f2">Fuentes: <em>Inventari de Can Batlló</em> (LaCol, 2013) · AMDSM</span>
+    </div>
+  </footer>
+
+  <script src="i18n_ca.js"></script>
+  <script src="i18n_eu.js"></script>
+  <script src="i18n_gl.js"></script>
+  <script src="i18n_en.js"></script>
+  <script src="i18n_engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

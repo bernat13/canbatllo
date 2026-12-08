@@ -1,0 +1,20 @@
+﻿FITXER DWG 3D — MODEL URBÀ
+===========================
+
+BARRI        : 16
+DISTRICTE    : 03
+DATA         : 12/11/2026
+
+FORMAT
+------
+Format     : DWG R2018 (AutoCAD)
+Contingut  : Geometria 3D (multipatch extrudit per edifici)
+SRS        : EPSG:25831 — ETRS89 UTM zona 31N
+Unitats    : metres
+
+CONTINGUT DEL FITXER DWG
+-------------------------
+Cada element 3D representa un edifici individual amb:
+  - Geometria : volum 3D (base + coberta + façanes)
+  - Cota base : Z_MIN (cota del terreny)
+  - Cota coberta : Z_MAX (cota de la coberta)

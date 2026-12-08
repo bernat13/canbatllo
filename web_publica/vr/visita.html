@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Visita Guiada VR · Fábrica Original de Can Batlló (1880–1912)</title>
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="vr_styles.css" />
+
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+        "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <header class="vr-topbar">
+    <div class="vr-brand">
+      <div class="vr-brand-icon">🏭</div>
+      <div>
+        <div id="topbar-title" class="vr-brand-title">Fábrica de Can Batlló (1880–1912) · Visita Guiada 3D &amp; Meta Quest VR</div>
+        <div id="topbar-sub" class="vr-brand-sub">La Bordeta (Sants-Montjuïc, Barcelona) · Reconstrucción 1:1 del plano histórico de 1912</div>
+      </div>
+    </div>
+    <div style="display:flex;align-items:center;gap:0.55rem;flex-wrap:wrap">
+      <div id="topbar-lang-bar" class="lang-switch-bar" role="group" aria-label="Idioma">
+        <button type="button" class="lang-btn" data-lang="ca" title="Català">CA</button>
+        <button type="button" class="lang-btn active" data-lang="es" title="Castellano">ES</button>
+        <button type="button" class="lang-btn" data-lang="eu" title="Euskara">EU</button>
+        <button type="button" class="lang-btn" data-lang="gl" title="Galego">GL</button>
+        <button type="button" class="lang-btn" data-lang="en" title="English">EN</button>
+      </div>
+      <span id="tour-status-pill" class="hud-pill" style="border-color:rgba(245,158,11,0.45)">🎙️ Guía listo en C/ Constitució</span>
+      <a id="topbar-back-link" href="../realidad-virtual.html" class="topbar-link-btn">← Volver a la Web</a>
+    </div>
+  </header>
+
+  <main class="vr-layout">
+    <section class="viewer-stage" aria-label="Visor 3D y Realidad Virtual de la Fábrica Original de Can Batlló">
+      <div id="three-canvas-wrap"></div>
+
+      <div id="fps-crosshair" class="fps-crosshair" aria-hidden="true"></div>
+      <button id="door-prompt" class="door-prompt" type="button" style="display:none"></button>
+
+      <div id="viewer-loading" class="viewer-loading">
+        <div style="font-size:2.2rem">🏭</div>
+        <div id="loader-msg">Cargando modelo arquitectónico 1:1 de Can Batlló (1880–1912)...</div>
+        <div class="loader-bar"><div id="loader-fill" class="loader-fill"></div></div>
+      </div>
+
+      <!-- Selector inicial de Idioma, Visita Guiada y Guía -->
+      <div id="guide-chooser-modal" class="guide-chooser-modal" style="display:none" role="dialog" aria-modal="true" aria-labelledby="chooser-title">
+        <div class="guide-chooser-box">
+          <div id="chooser-tag" class="guide-chooser-tag">Dos Visitas Guiadas · Can Batlló (1912 y Actualidad)</div>
+          <h2 id="chooser-title">Elige tu Visita Guiada por Can Batlló</h2>
+          <p id="chooser-step-lang" class="guide-chooser-sub" style="margin-bottom:0.55rem">1. Elige el idioma de la visita y la voz:</p>
+          <div id="modal-lang-bar" class="modal-lang-grid" role="group" aria-label="Idioma">
+            <button type="button" class="modal-lang-btn" data-lang="ca">Català</button>
+            <button type="button" class="modal-lang-btn active" data-lang="es">Castellano</button>
+            <button type="button" class="modal-lang-btn" data-lang="eu">Euskara</button>
+            <button type="button" class="modal-lang-btn" data-lang="gl">Galego</button>
+            <button type="button" class="modal-lang-btn" data-lang="en">English</button>
+          </div>
+          <p id="chooser-step-tour" class="guide-chooser-sub">2. Selecciona qué recorrido quieres hacer sobre el recinto 1:1:</p>
+          <div class="tour-choice-grid">
+            <button id="pick-tour-1912" class="tour-choice-card active" type="button">
+              <div class="tour-choice-head">
+                <span class="tour-choice-icon">🏭</span>
+                <span id="tour-1912-pill" class="tour-choice-pill pill-1912">12 Paradas · 1912</span>
+              </div>
+              <strong id="tour-1912-label">Fábrica Textil de 1912</strong>
+              <small id="tour-1912-desc">Inmersión histórica en Sobrinos de Juan Batlló: calles de los 5 continentes, 700 telares, calderas, voltes catalanes y oficios.</small>
+            </button>
+            <button id="pick-tour-actual" class="tour-choice-card" type="button">
+              <div class="tour-choice-head">
+                <span class="tour-choice-icon">✊</span>
+                <span id="tour-actual-pill" class="tour-choice-pill pill-actual">10 Paradas · Hoy y 11J</span>
+              </div>
+              <strong id="tour-actual-label">Can Batlló Hoy y el 11J de 2011</strong>
+              <small id="tour-actual-desc">Recuperación vecinal del 11 de junio de 2011 y usos actuales: Zona de Juego, Bloc 11 (Bar y Biblioteca), Fundació Salvador Seguí, BLOC4BCN, EMAV, futuro Arxiu y Parc.</small>
+            </button>
+          </div>
+          <p id="chooser-step-guide" class="guide-chooser-sub" style="margin-bottom:0.75rem">3. Elige el guía para comenzar el recorrido con voz:</p>
+          <div class="guide-chooser-grid">
+            <button id="choose-joan" class="guide-choice-card" type="button">
+              <div class="guide-choice-avatar" style="background:linear-gradient(135deg,#a64b38,#d95d39)">👴</div>
+              <strong id="joan-name-label">Maestro Joan</strong>
+              <span id="joan-role-label">Encargado de Telares · La Bordeta</span>
+              <small id="joan-desc-label">Veterano obrero textil que conoce cada nave, caldera y calle de la fábrica.</small>
+            </button>
+            <button id="choose-laia" class="guide-choice-card" type="button">
+              <div class="guide-choice-avatar" style="background:linear-gradient(135deg,#1d4ed8,#0284c7)">👩‍🏫</div>
+              <strong id="laia-name-label">Laia</strong>
+              <span id="laia-role-label">Arquitecta e Historiadora Industrial</span>
+              <small id="laia-desc-label">Especialista en el plano de 1912, la arquitectura industrial de Molinero y los oficios textiles.</small>
+            </button>
+          </div>
+          <button id="choose-free-explore" class="guide-chooser-skip" type="button">Explorar libremente el recinto sin iniciar la visita todavía →</button>
+        </div>
+      </div>
+
+      <div class="viewer-hud-top">
+        <div id="hud-mode-pill" class="hud-pill">🎮 3ª Persona · WASD mover · [V] 1ª Pers. · [E] Portón · [T] Tejados · [G] Siguiente</div>
+        <div id="hud-scale-pill" class="hud-pill">🧵 Fábrica Textil Viva · Escala Real 1:1 (200 × 140 m)</div>
+      </div>
+
+      <div class="viewer-hud-bottom">
+        <div id="guide-card" class="guide-card">
+          <div class="guide-card-head">
+            <span id="guide-speaker-label" class="guide-speaker">🎙️ Maestro Joan · Guía de Can Batlló</span>
+            <div style="display:flex;align-items:center;gap:0.5rem">
+              <span id="tour-badge" style="font-size:0.74rem;color:#93c5fd;font-weight:700">Parada 1 / 12 · 1878–1880</span>
+              <button id="btn-guide-hide" class="guide-hide-btn" type="button" title="Ocultar panel del guía [H]">✕ Ocultar</button>
+            </div>
+          </div>
+          <h4 id="tour-title">Carrer de la Constitució: Nace Can Batlló</h4>
+          <p id="tour-speech" class="guide-speech">
+            Pulsa «Iniciar Visita Guiada» para recorrer la fábrica original de 1880–1912 a escala real 1:1 con narración en voz, maquinaria textil en movimiento y cubiertas desmontables.
+          </p>
+          <div id="tour-facts" class="guide-facts"></div>
+          <div class="guide-controls-bar">
+            <button id="btn-tour-prev" class="ctrl-btn" type="button">⏮ Anterior</button>
+            <button id="btn-tour-repeat" class="ctrl-btn" type="button">🔁 Repetir Voz</button>
+            <button id="btn-tour-next" class="ctrl-btn active" type="button">⏭ Siguiente Parada [G]</button>
+          </div>
+        </div>
+        <button id="btn-guide-show" class="vr-show-guide-btn" type="button" style="display:none">🎙️ Mostrar Guía [H]</button>
+      </div>
+    </section>
+
+    <aside class="vr-sidebar" aria-label="Controles de la Visita Virtual">
+      <div class="side-block">
+        <h5 id="vr-heading">🥽 Realidad Virtual (Meta Quest)</h5>
+        <div id="vr-btn-host"></div>
+        <p id="vr-hint" style="margin:0.45rem 0 0;font-size:0.72rem;color:var(--muted)">
+          En Meta Quest abre esta página en HTTPS y pulsa <strong>ENTER VR</strong>. Usa el joystick izquierdo para caminar y el gatillo para avanzar de parada.
+        </p>
+      </div>
+
+      <div class="side-block">
+        <h5 id="sidebar-tour-heading">🎙️ Visita Guiada · Fábrica 1912 (12 Paradas)</h5>
+        <div class="btn-grid-2" style="margin-bottom:0.45rem">
+          <button id="btn-tour-mode-1912" class="ctrl-btn tour-tab-1912 active" type="button">🏭 1912 (12)</button>
+          <button id="btn-tour-mode-actual" class="ctrl-btn tour-tab-actual" type="button">✊ Hoy · 11J (10)</button>
+        </div>
+        <button id="btn-start-tour" class="ctrl-btn primary-tour" type="button" style="margin-bottom:0.45rem">▶ Elegir Visita / Guía / Idioma</button>
+        <div class="btn-grid-2" style="margin-bottom:0.55rem">
+          <button id="btn-voice-toggle" class="ctrl-btn active" type="button">🔊 Voz: SÍ</button>
+          <button id="btn-auto-tour" class="ctrl-btn" type="button">⏩ Auto: NO</button>
+        </div>
+        <div id="stops-list" class="stops-list"></div>
+      </div>
+
+      <div class="side-block">
+        <h5 id="cam-heading">🎥 Cámara y Modos de Exploración</h5>
+        <div class="btn-grid-3" style="margin-bottom:0.45rem">
+          <button id="btn-mode-3p" class="ctrl-btn active" type="button">🚶 3ª Pers.</button>
+          <button id="btn-mode-1p" class="ctrl-btn" type="button">👁️ 1ª Pers.</button>
+          <button id="btn-mode-orbit" class="ctrl-btn" type="button">🛰️ Órbita</button>
+        </div>
+        <div class="btn-grid-2">
+          <button id="btn-toggle-gate" class="ctrl-btn" type="button">🚪 Portón [E]</button>
+          <button id="btn-toggle-roofs" class="ctrl-btn" type="button">🏗️ Tejados [T]</button>
+          <button id="btn-toggle-night" class="ctrl-btn" type="button">🌙 Noche [N]</button>
+          <button id="btn-toggle-blocs" class="ctrl-btn active" type="button">🏛️ Usos 1912 [B]</button>
+          <button id="btn-toggle-current" class="ctrl-btn" type="button" style="grid-column:span 2;border-color:rgba(16,185,129,0.55)">📍 Orientación Actual (Blocs Hoy) [C]</button>
+          <button id="btn-reset-view" class="ctrl-btn" type="button" style="grid-column:span 2">↺ Volver al Inicio</button>
+        </div>
+      </div>
+
+      <div class="side-block">
+        <h5 id="keys-heading">⌨️ Atajos de Teclado</h5>
+        <div id="keys-help-body" class="keys-help">
+          <kbd>W</kbd>/<kbd>S</kbd> o <kbd>↑</kbd><kbd>↓</kbd>: Caminar de frente (<kbd>Shift</kbd> correr)<br />
+          <kbd>A</kbd>/<kbd>D</kbd> o <kbd>←</kbd><kbd>→</kbd>: Girar personaje · <strong>Ratón:</strong> Mirar<br />
+          <kbd>V</kbd> Cambiar 1ª / 3ª Persona · <kbd>O</kbd> Vista aérea<br />
+          <kbd>E</kbd> Abrir/cerrar portón · <kbd>T</kbd> Levantar tejados<br />
+          <kbd>B</kbd> Paneles 1912 · <kbd>C</kbd> Paneles Hoy (Blocs)<br />
+          <kbd>N</kbd> Turno de noche · <kbd>G</kbd> Siguiente parada · <kbd>H</kbd> Panel
+        </div>
+      </div>
+    </aside>
+  </main>
+
+  <script type="module" src="viewer3d.js"></script>
+</body>
+</html>

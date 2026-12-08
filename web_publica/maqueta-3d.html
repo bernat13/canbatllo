@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maqueta Arquitectónica en Impresión 3D · Fábrica Original de Can Batlló</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-i18n-title="m3d.pageTitle">
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-badge">🏭</div>
+        <div class="brand-text">
+          <span class="brand-title" data-i18n="common.brandTitle">Can Batlló · Historia y 3D</span>
+          <span class="brand-sub" data-i18n="common.brandSub">La Bordeta · Sants-Montjuïc, Barcelona</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Secciones del proyecto">
+        <a href="index.html" data-i18n="common.navHome">Inicio</a>
+        <a href="historia.html" data-i18n="common.navHistory">Historia</a>
+        <a href="realidad-virtual.html" data-i18n="common.navVr">Realidad Virtual</a>
+        <a href="maqueta-3d.html" class="active" data-i18n="common.navModel">Maqueta 3D</a>
+        <a href="tests.html" data-i18n="common.navTests">Tests</a>
+        <a href="ruta-memoria.html" data-i18n="common.navRoute">Ruta y Memoria</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow" data-i18n="m3d.eyebrow">Fabricación Digital y Patrimonio Tangible · Bambu Lab P1S + AMS (8 Colores PLA)</span>
+      <h1 data-i18n="m3d.h1">Maqueta Arquitectónica en <em>Impresión 3D</em> (1:200 y 1:1000)</h1>
+      <p data-i18n="m3d.lead">
+        Todos los archivos STL y proyectos nativos <code>.3mf</code> de Bambu Studio 2.8 están listos para imprimir tanto una
+        <strong>maqueta expositora modular de 100 × 70 cm (escala 1:200)</strong> con cubiertas desmontables como una
+        <strong>maqueta compacta de escritorio (20 × 14 cm, escala 1:1000)</strong> que cabe en una sola placa.
+      </p>
+    </div>
+  </section>
+
+  <section class="alt">
+    <div class="container">
+      <figure class="card-white" style="margin:0 0 1.8rem;padding:1.15rem">
+        <img src="assets/img/render_corte_interior_3d.jpg" alt="Corte abierto de la maqueta 3D de Can Batlló mostrando telares, columnas de hierro, calderas y estampación" style="width:100%;max-height:520px;object-fit:cover;border-radius:12px;border:1px solid var(--border-light)" />
+        <figcaption style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.6rem;margin-top:0.85rem;font-size:0.87rem;color:var(--ink-muted)">
+          <span data-i18n="m3d.figCap1"><strong>Versión abierta con cubiertas desmontables:</strong> basta levantar el tejado de la Gran Nau Central, Bloc 4, Bloc 11, Calderas o Nave de Gran Via para mostrar los telares, columnas y calderas interiores.</span>
+          <span style="font-size:0.78rem;color:var(--brick-dark);font-weight:600" data-i18n="m3d.figCap2">8 colores PLA · Bambu Studio .3mf + STL</span>
+        </figcaption>
+      </figure>
+
+      <div class="print-grid">
+        <div class="card-white">
+          <h3 style="margin-top:0" data-i18n="m3d.planH">📐 Plano de Despiece Modular 5×4 (Escala 1:200)</h3>
+          <img src="assets/img/plano_placas.png" alt="Plano de despiece de 20 placas de 200x175 mm para Bambu Lab P1S" style="border-radius:10px;border:1px solid var(--border-light)" />
+          <p style="font-size:0.86rem;color:var(--ink-muted);margin:0.85rem 0 0" data-i18n="m3d.planP">
+            El recinto histórico de <strong>200 × 140 m</strong> se escala exactamente a <strong>1:200 (100,0 × 70,0 cm)</strong>
+            en una rejilla limpia de <strong>20 placas de 200 × 175 mm</strong>. Todas las placas caben cómodamente en la cama de
+            <strong>Bambu Lab P1S (256 × 256 mm)</strong>, evitando la zona del cortador de filamento y dejando espacio trasero para
+            la torre de purga AMS. Las <strong>8 placas centrales (naranja ★)</strong> existen además en versión abierta sin techo.
+          </p>
+        </div>
+
+        <div>
+          <div class="card-white" style="margin-bottom:1.2rem">
+            <h3 style="margin-top:0" data-i18n="m3d.palH">🎨 Paleta Arquitectónica en 8 Filamentos PLA</h3>
+            <p style="font-size:0.85rem;color:var(--ink-muted);margin-top:-0.25rem" data-i18n="m3d.palP">
+              Cada color corresponde a un material histórico de la fábrica original de 1880–1912. Los archivos <code>.3mf</code> traen los 8 extrusores preasignados:
+            </p>
+            <div class="pla-palette">
+              <a class="pla-chip" href="https://eu.store.bambulab.com/products/pla-matte" target="_blank" rel="noopener">
+                <div class="pla-color" style="background:#A64B38"></div>
+                <div><strong data-i18n="m3d.c1t">1. Ladrillo Catalán</strong><span data-i18n="m3d.c1s">Fachadas, pilastras y chimenea</span><span class="pla-ref">PLA Matte · Terracotta ↗</span></div>
+              </a>
+              <a class="pla-chip" href="https://eu.store.bambulab.com/products/pla-matte" target="_blank" rel="noopener">
+                <div class="pla-color" style="background:#3B3E42"></div>
+                <div><strong data-i18n="m3d.c2t">2. Teja / Pizarra</strong><span data-i18n="m3d.c2s">Cubiertas y tejados desmontables</span><span class="pla-ref">PLA Matte · Charcoal ↗</span></div>
+              </a>
+              <a class="pla-chip" href="https://eu.store.bambulab.com/products/pla-matte" target="_blank" rel="noopener">
+                <div class="pla-color" style="background:#C9B99F"></div>
+                <div><strong data-i18n="m3d.c3t">3. Piedra Montjuïc</strong><span data-i18n="m3d.c3s">Zócalos, cornisas y torre agua</span><span class="pla-ref">PLA Matte · Desert Tan ↗</span></div>
+              </a>
+              <a class="pla-chip" href="https://eu.store.bambulab.com/products/pla-matte" target="_blank" rel="noopener">
+                <div class="pla-color" style="background:#ECE8DF"></div>
+                <div><strong data-i18n="m3d.c4t">4. Blanco Encalado</strong><span data-i18n="m3d.c4s">Paños de algodón y galerías</span><span class="pla-ref">PLA Matte · Ivory White ↗</span></div>
+              </a>
+              <a class="pla-chip" href="https://eu.store.bambulab.com/products/pla-basic-filament" target="_blank" rel="noopener">
+                <div class="pla-color" style="background:#242930"></div>
+                <div><strong data-i18n="m3d.c5t">5. Hierro Forjado</strong><span data-i18n="m3d.c5s">Columnas, telares, calderas, vía</span><span class="pla-ref">PLA Basic · Black ↗</span></div>
+              </a>
+              <a class="pla-chip" href="https://eu.store.bambulab.com/products/pla-matte" target="_blank" rel="noopener">
+                <div class="pla-color" style="background:#8E887E"></div>
+                <div><strong data-i18n="m3d.c6t">6. Pavimento Adoquín</strong><span data-i18n="m3d.c6s">Calles de los 5 Continentes</span><span class="pla-ref">PLA Matte · Ash Grey ↗</span></div>
+              </a>
+              <a class="pla-chip" href="https://eu.store.bambulab.com/products/pla-basic-filament" target="_blank" rel="noopener">
+                <div class="pla-color" style="background:#3A7FA8"></div>
+                <div><strong data-i18n="m3d.c7t">7. Azul Vidrio / Agua</strong><span data-i18n="m3d.c7s">Canal de la Infanta y lucernarios</span><span class="pla-ref">PLA Basic · Blue Grey ↗</span></div>
+              </a>
+              <a class="pla-chip" href="https://eu.store.bambulab.com/products/pla-matte" target="_blank" rel="noopener">
+                <div class="pla-color" style="background:#3F704D"></div>
+                <div><strong data-i18n="m3d.c8t">8. Verde Horts</strong><span data-i18n="m3d.c8s">Huertos de Can Mangala y árboles</span><span class="pla-ref">PLA Matte · Dark Green ↗</span></div>
+              </a>
+            </div>
+          </div>
+
+          <div class="card-white">
+            <h3 style="margin-top:0" data-i18n="m3d.dirH">📦 Carpetas generadas en <code>impresion_3d/</code></h3>
+            <ul style="margin:0;padding-left:1.15rem;font-size:0.85rem;color:var(--ink-muted);display:grid;gap:0.42rem">
+              <li data-i18n="m3d.d1"><strong><code>01_version_cerrada_placas/</code></strong> — 20 placas 1:200 (STL RGB555 + 3MF 8 colores + STLs separados por color).</li>
+              <li data-i18n="m3d.d2"><strong><code>02_version_abierta_sin_techo/</code></strong> — 8 placas centrales sin cubierta con telares, columnas y calderas vistas.</li>
+              <li data-i18n="m3d.d3"><strong><code>03_tejados_desmontables_y_chimenea/</code></strong> — Tejados desmontables encajables + Chimenea 35 m (175 mm) + <strong>Telar histórico 1:50</strong>.</li>
+              <li data-i18n="m3d.d4"><strong><code>04_proyectos_bambu_3mf/</code></strong> — 3 proyectos multiplaca listos para abrir con doble clic en Bambu Studio 2.8.</li>
+              <li data-i18n="m3d.d5"><strong><code>05_maqueta_compacta_demo/</code></strong> — <strong>Escala 1:1000 (200 × 140 mm)</strong> en 1 sola placa (cerrada y abierta con tejados en 2 placas).</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pasos recomendados de impresión -->
+      <div class="card-white" style="margin-top:1.6rem">
+        <h3 style="margin-top:0;font-family:var(--font-serif);font-size:1.35rem" data-i18n="m3d.guideH">🖨️ Guía rápida de impresión y montaje</h3>
+        <div class="print-steps">
+          <div class="print-step-item">
+            <strong data-i18n="m3d.s1t">1. Empieza por la Maqueta Compacta 1:1000</strong>
+            <p data-i18n="m3d.s1p">Abre <code>05_maqueta_compacta_demo/CanBatllo_1_1000_Abierta_con_Tejados_2placas.3mf</code> en Bambu Studio para tener en pocas horas la fábrica entera sobre una mesa (20 × 14 cm).</p>
+          </div>
+          <div class="print-step-item">
+            <strong data-i18n="m3d.s2t">2. Parámetros óptimos en Bambu P1S</strong>
+            <p data-i18n="m3d.s2p">Boquilla 0,4 mm · Altura de capa 0,20 mm (0,16 mm para la escala 1:1000) · Generador de paredes <strong>Arachne</strong> · Relleno 15 % Gyroid · Soportes en árbol solo en placa.</p>
+          </div>
+          <div class="print-step-item">
+            <strong data-i18n="m3d.s3t">3. ¿Sin AMS o con solo 4 colores?</strong>
+            <p data-i18n="m3d.s3p">En Bambu Studio reasigna los slots 5–8 a tus 4 bobinas principales (Terracotta, Charcoal, Ivory White y Ash Grey), o imprime en monocromo los archivos <code>.stl</code> y píntalos con acrílico.</p>
+          </div>
+          <div class="print-step-item">
+            <strong data-i18n="m3d.s4t">4. Regeneración paramétrica en Python</strong>
+            <p data-i18n="m3d.s4p">¿Quieres otra escala (p. ej. 1:300 o 1:500)? Edita <code>SCALE_TABLE</code> en <code>scripts/generar_3mf_canbatllo.py</code> y ejecuta el script para regenerar todos los STL y 3MF automáticamente.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-next-strip">
+    <div class="container page-next-inner">
+      <a class="btn" style="background:#fff;color:var(--ink-dark);border-color:var(--border-light)" href="realidad-virtual.html" data-i18n="m3d.prev">← Realidad Virtual</a>
+      <a class="btn btn-primary" href="tests.html" data-i18n="m3d.next">Siguiente: Tests Interactivos y Certificado PDF →</a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container footer-bottom" style="margin-top:0;border-top:none;padding-top:0">
+      <span data-i18n="m3d.f1">Maqueta 3D Multicolor Can Batlló · Bambu Lab P1S + AMS</span>
+      <span data-i18n="m3d.f2">Reconstrucción paramétrica 1:1 → 1:200 y 1:1000</span>
+    </div>
+  </footer>
+
+  <script src="i18n_ca.js"></script>
+  <script src="i18n_eu.js"></script>
+  <script src="i18n_gl.js"></script>
+  <script src="i18n_en.js"></script>
+  <script src="i18n_engine.js"></script>
+</body>
+</html>

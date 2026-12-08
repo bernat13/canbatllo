@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Realidad Virtual (Meta Quest) · Fábrica Original de Can Batlló</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-i18n-title="vr.pageTitle">
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-badge">🏭</div>
+        <div class="brand-text">
+          <span class="brand-title" data-i18n="common.brandTitle">Can Batlló · Historia y 3D</span>
+          <span class="brand-sub" data-i18n="common.brandSub">La Bordeta · Sants-Montjuïc, Barcelona</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Secciones del proyecto">
+        <a href="index.html" data-i18n="common.navHome">Inicio</a>
+        <a href="historia.html" data-i18n="common.navHistory">Historia</a>
+        <a href="realidad-virtual.html" class="active" data-i18n="common.navVr">Realidad Virtual</a>
+        <a href="maqueta-3d.html" data-i18n="common.navModel">Maqueta 3D</a>
+        <a href="tests.html" data-i18n="common.navTests">Tests</a>
+        <a href="ruta-memoria.html" data-i18n="common.navRoute">Ruta y Memoria</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-banner">
+    <div class="container">
+      <span class="eyebrow" data-i18n="vr.eyebrow">Experiencia Inmersiva WebXR · Ordenador y Gafas Meta Quest</span>
+      <h1 data-i18n="vr.h1">Visita Guiada en <em>Realidad Virtual</em>: camina por Can Batlló en 1912</h1>
+      <p data-i18n="vr.lead">
+        Recorre la fábrica original a escala real 1:1 (200 × 140 m) desde tu navegador o con gafas Meta Quest,
+        eligiendo como guía al Maestro Joan o a Laia mientras los telares, la máquina de vapor y la chimenea de 35 metros cobran vida.
+      </p>
+    </div>
+  </section>
+
+  <section class="dark-sec">
+    <div class="container">
+      <div class="vr-showcase-grid">
+        <article class="vr-photo-card">
+          <img src="assets/img/render_fachada_chimenea_3d.jpg" alt="Perspectiva 3D de la Calle de América, la Chimenea de 35 m y la Gran Nau Central de Can Batlló" />
+          <div class="vr-photo-body">
+            <h3 data-i18n="vr.card1t">🥽 Inmersión 1:1 directa en el navegador (WebXR)</h3>
+            <p data-i18n="vr.card1p">
+              Sin instalar aplicaciones externas: abre la visita desde el navegador de tus <strong>Meta Quest</strong> (en HTTPS)
+              o en cualquier ordenador. Camina por las Calles de los Cinco Continentes, abre el portón de Carrer de la Constitució
+              con <strong>[E]</strong> y activa el turno nocturno con <strong>[N]</strong>.
+            </p>
+          </div>
+        </article>
+
+        <article class="vr-photo-card">
+          <img src="assets/img/render_corte_interior_3d.jpg" alt="Modo Rayos X levantando las cubiertas desmontables de Can Batlló para ver los telares" />
+          <div class="vr-photo-body">
+            <h3 data-i18n="vr.card2t">🏗️ Modo Rayos X [T] y Visita Guiada por Todas las Naves (12 Paradas)</h3>
+            <p data-i18n="vr.card2p">
+              Pulsa <strong>[T]</strong> en cualquier momento para levantar las cubiertas desmontables y observar las columnatas de hierro fundido,
+              los telares mecánicos con embarrados, las calderas de carbón y las prensas de estampación mientras tu guía te lleva al interior de cada nave.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <div class="vr-access-banner">
+        <div>
+          <span class="vr-lock-pill" data-i18n="vr.pill">✅ Acceso Directo Abierto · Modelo 3D 1:1 (GLB + Three.js WebXR)</span>
+          <h3 data-i18n="vr.enterH">Entrar a la Visita Virtual de Can Batlló</h3>
+          <p data-i18n="vr.enterP">
+            El modelo arquitectónico 3D ha sido reconstruido expresamente para este proyecto a partir del <strong>plano histórico de 1912</strong>
+            (<em>Sobrinos de Juan Batlló</em>, 1:500) y el <em>Inventari de Can Batlló</em> (2013). Recorre las <strong>12 paradas</strong>
+            entrando en todas las naves productivas o explora libremente en 1ª Persona, 3ª Persona o Vista Orbital.
+          </p>
+          <ul class="vr-features-list">
+            <li data-i18n="vr.f1">🎙️ <strong>Dos visitas guiadas en 5 idiomas (Català · Castellano · Euskara · Galego · English):</strong> <em>Fábrica Textil de 1912</em> (12 paradas inmersivas) y <em>Can Batlló Hoy y el 11J de 2011</em> (10 paradas: Zona de Juego, Bloc 11, Biblioteca, Bar, Fundació Salvador Seguí, BLOC4BCN, EMAV, futuro Arxiu y Parc).</li>
+            <li data-i18n="vr.f2">🐎 <strong>Red ferroviaria mixta (1912):</strong> caballo de tiro + vagones de algodón por el anillo y la curva en S de la chimenea, vagonetas Decauville empujadas a mano (C/ África–pasillo 12' y Calderas) y apartadero exterior de la Magòria.</li>
+            <li data-i18n="vr.f3">🧵 <strong>Maquinaria y ~160 trabajadores (1912):</strong> 51 telares Lancashire con embarrados, calderas Corliss, estampación con voltes catalanes y cerchas Polonceau, oficinas de Portería y almacén de algodón #62.</li>
+            <li data-i18n="vr.f4">🥽 <strong>Meta Quest WebXR:</strong> movimiento con joystick izquierdo, giro con derecho y cambio de parada con gatillo.</li>
+          </ul>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:0.85rem">
+          <a class="btn btn-primary" href="vr/visita.html" style="padding:0.95rem 1.35rem;font-size:0.98rem" data-i18n="vr.btn1912">🏭 Abrir Visita VR · Fábrica 1912</a>
+          <a class="btn btn-primary" href="vr/visita.html?tour=actual" style="padding:0.95rem 1.35rem;font-size:0.98rem;background:linear-gradient(135deg,#047857,#10b981);border-color:#34d399" data-i18n="vr.btnActual">✊ Abrir Visita VR · Hoy y 11J 2011</a>
+          <a class="btn btn-secondary" href="assets/docs/Guion_Visita_Guiada_Can_Batllo.pdf" target="_blank" rel="noopener" data-i18n="vr.btnPdf">📄 Descargar Guión 1912 (PDF)</a>
+          <div style="background:rgba(15,23,42,0.75);border:1px solid #334155;border-radius:10px;padding:0.8rem;font-size:0.78rem;color:#cbd5e1" data-i18n="vr.questBox">
+            <strong>Probar en Meta Quest en red local:</strong><br />
+            <code style="font-family:var(--font-mono);color:#fde68a">python3 web_publica/iniciar_servidor_publico.py --https</code><br />
+            Abre <code style="font-family:var(--font-mono)">https://&lt;tu-ip&gt;:8443/vr/visita.html</code> en el navegador de las Quest.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Metodología y contraste documental -->
+  <section class="alt">
+    <div class="container">
+      <div class="sec-header">
+        <div class="sec-tag" data-i18n="vr.methTag">Trazabilidad y Rigor Documental · Contraste con Fuentes Primarias</div>
+        <h2 data-i18n="vr.methH">¿De dónde salen los planos, el modelo 3D VR y las maquetas imprimibles?</h2>
+        <p data-i18n="vr.methP">
+          Actualmente no existe publicado en abierto un modelo 3D histórico completo de la fábrica original de Can Batlló de 1880–1912.
+          Por ello, <strong>tanto el modelo 1:1 de Realidad Virtual (<code>.glb</code>) como todas las maquetas imprimibles (<code>.3mf</code> / <code>.stl</code>)</strong>
+          han sido generados paramétricamente en Python a partir de la documentación primaria recopilada en este proyecto.
+          Aquí puedes contrastar cada decisión constructiva con su fuente exacta:
+        </p>
+      </div>
+
+      <div class="photo-mosaic" style="margin-bottom:2rem">
+        <figure class="mosaic-card">
+          <a href="assets/img/plano_1912_can_batllo.jpg" target="_blank" rel="noopener">
+            <img src="assets/img/plano_1912_can_batllo.jpg" alt="Plano original Planta Baja de 1912 de Sobrinos de Juan Batlló (escala 1:500)" />
+          </a>
+          <figcaption class="mosaic-caption">
+            <strong data-i18n="vr.src1t">1. Plano Original de 1912 (Escala 1:500)</strong>
+            <span data-i18n="vr.src1s">AMDSM · <em>Inventari de Can Batlló</em>, pág. 38. Fija la implantación de naves (#1–64), Calles de los 5 Continentes, curvas ferroviarias, chimenea y huertos.</span>
+          </figcaption>
+        </figure>
+        <figure class="mosaic-card">
+          <a href="assets/img/foto_aerea_1930.jpg" target="_blank" rel="noopener">
+            <img src="assets/img/foto_aerea_1930.jpg" alt="Vista aérea histórica de Can Batlló en los años 1930" />
+          </a>
+          <figcaption class="mosaic-caption">
+            <strong data-i18n="vr.src2t">2. Fotografía Aérea Histórica (años 1930)</strong>
+            <span data-i18n="vr.src2s">AMDSM · <em>Inventari de Can Batlló</em>, pág. 39. Fija alturas de plantas, claraboya cenital del Bloc 8, frontones gemelos de Gran Via (#55) y esbeltez de la chimenea.</span>
+          </figcaption>
+        </figure>
+        <figure class="mosaic-card">
+          <a href="assets/img/render_aerea_3d.jpg" target="_blank" rel="noopener">
+            <img src="assets/img/render_aerea_3d.jpg" alt="Reconstrucción 3D resultante generada paramétricamente en Python" />
+          </a>
+          <figcaption class="mosaic-caption">
+            <strong data-i18n="vr.src3t">3. Modelo 3D Resultante (VR 1:1 y Maquetas 1:200 / 1:1000)</strong>
+            <span data-i18n="vr.src3s">Generado por <code>scripts/generar_canbatllo_3d.py</code> y <code>generar_3mf_canbatllo.py</code>: una sola geometría maestra para WebXR y Bambu Studio.</span>
+          </figcaption>
+        </figure>
+      </div>
+
+      <!-- Tabla de citas y trazabilidad exacta -->
+      <div class="card-white" style="margin-bottom:1.6rem;overflow-x:auto">
+        <h3 style="margin-top:0;font-family:var(--font-serif);font-size:1.35rem" data-i18n="vr.tblH">📚 Fuentes citadas en la documentación entregada (para contrastar el plano)</h3>
+        <table style="width:100%;border-collapse:collapse;font-size:0.86rem;line-height:1.5">
+          <thead>
+            <tr style="border-bottom:2px solid var(--border-light);text-align:left;color:var(--brick-dark)">
+              <th style="padding:0.65rem 0.6rem" data-i18n="vr.th1">Elemento del Modelo 3D / Maqueta</th>
+              <th style="padding:0.65rem 0.6rem" data-i18n="vr.th2">Fuente exacta en la documentación entregada</th>
+              <th style="padding:0.65rem 0.6rem" data-i18n="vr.th3">Archivo / Crédito original</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr style="border-bottom:1px solid var(--border-light)">
+              <td style="padding:0.65rem 0.6rem" data-i18n="vr.tr1a"><strong>Planta general, Calles de los 5 Continentes, curvas ferroviarias, salida Noreste (Magòria), muelle interior África y Horts</strong></td>
+              <td style="padding:0.65rem 0.6rem" data-i18n="vr.tr1b"><em>Inventari de Can Batlló</em> (LaCol / Secretariat d'Entitats de Sants, Hostafrancs i la Bordeta, 2013, ISBN 978-84-616-8186-0), <strong>pág. 38</strong> (PDF p. 44): <em>«Plànol de la fàbrica de Can Batlló, 1912 · Sobrinos de Juan Batlló · Planta Baja · Escala 1:500»</em>.</td>
+              <td style="padding:0.65rem 0.6rem">Arxiu Municipal del Districte de Sants-Montjuïc (AMDSM)</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border-light)">
+              <td style="padding:0.65rem 0.6rem" data-i18n="vr.tr2a"><strong>Alzados, 3 plantas de la Gran Nau Central, linterna cenital y frontones gemelos de Gran Via (#55)</strong></td>
+              <td style="padding:0.65rem 0.6rem" data-i18n="vr.tr2b"><em>Inventari de Can Batlló</em>, <strong>pág. 39</strong> (PDF p. 45, vista aérea años 1930), <strong>pág. 35</strong> (escritura notarial 21/11/1892: <em>«edificio principal de bajos y dos pisos»</em>) y <strong>pág. 110</strong> (vista desde Sant Medir, 2013).</td>
+              <td style="padding:0.65rem 0.6rem">AMDSM · Arxiu Històric de Protocols de Barcelona · LaCol</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border-light)">
+              <td style="padding:0.65rem 0.6rem" data-i18n="vr.tr3a"><strong>Muro perimetral (2,45 m), Chimenea de 35 m, 700 telares, central eléctrica y 8 hectáreas</strong></td>
+              <td style="padding:0.65rem 0.6rem" data-i18n="vr.tr3b"><em>Inventari de Can Batlló</em>, Cap. 2 (<em>Dels Batlló als Muñoz</em>, Agustí Giralt), <strong>págs. 39, 42, 45</strong> y <em>Cronologia</em>, <strong>pág. 163</strong> (proyecto de Juan Antonio Molinero, marzo 1878; ordenanza del ingeniero municipal de Sants).</td>
+              <td style="padding:0.65rem 0.6rem">Agustí Giralt · <em>Inventari de Can Batlló</em> (2013)</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border-light)">
+              <td style="padding:0.65rem 0.6rem" data-i18n="vr.tr4a"><strong>Embarrados aéreos, maquinaria de estampación (1883) y secaderos interiores</strong></td>
+              <td style="padding:0.65rem 0.6rem" data-i18n="vr.tr4b"><em>Inventari de Can Batlló</em>, <strong>págs. 42–43</strong> (PDF pp. 48–49): fotografías interiores de 1896 (<em>Quadre d'aigües i estampats</em> y <em>Secció d'aprestos i estampats</em>).</td>
+              <td style="padding:0.65rem 0.6rem">Fondo Fernando Batlló Canadell – Arxiu Municipal de Sants</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border-light)">
+              <td style="padding:0.65rem 0.6rem" data-i18n="vr.tr5a"><strong>Texturas de ladrillo, teja árabe vs. placa ondulada, placas «BLOQUE OCHO», Torre de Agua y tendidos aéreos</strong></td>
+              <td style="padding:0.65rem 0.6rem" data-i18n="vr.tr5b"><em>Inventari de Can Batlló</em>, <strong>págs. 37, 57, 59 y 110</strong> (PDF pp. 43, 63, 65 y 116) y <strong>pág. 123</strong> (trabajadoras en calle interior, 1963).</td>
+              <td style="padding:0.65rem 0.6rem">Xavi Corbella · AMDSM · LaCol</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border-light)">
+              <td style="padding:0.65rem 0.6rem" data-i18n="vr.tr6a"><strong>Canal de la Infanta (1820) y conexión ferroviaria exterior de la Magòria (1912)</strong></td>
+              <td style="padding:0.65rem 0.6rem" data-i18n="vr.tr6b"><em>Inventari de Can Batlló</em>, <strong>pág. 44</strong> (mapa 1:30.000 del Canal de la Infanta) y <strong>págs. 163–164</strong> (inauguración de la estación de la Magòria por Domènech i Estapà el 29/12/1912).</td>
+              <td style="padding:0.65rem 0.6rem">Mariano Tomás y Barba – Institut Cartogràfic de Catalunya (ICC)</td>
+            </tr>
+            <tr style="border-bottom:1px solid var(--border-light)">
+              <td style="padding:0.65rem 0.6rem" data-i18n="vr.tr7a"><strong>Criterio de fidelidad 1912 (exclusión de añadidos posteriores como la torre de la actual EMAV)</strong></td>
+              <td style="padding:0.65rem 0.6rem" data-i18n="vr.tr7b">Contraste entre el plano de 1912 (<em>Inventari</em>, pág. 38), la foto aérea de 1930 (pág. 39) y el estado actual del Bloc 7 (<a href="https://arquitecturaviva.com/works/emav-can-batllo-barcelona-8" target="_blank" rel="noopener">Arquitectura Viva</a> · Adrià Goula). La torre de obra vista de la actual EMAV se construyó tras 1930, por lo que <strong>no se incluye en la geometría de 1912</strong> (solo el torreón original del Bloc 8).</td>
+              <td style="padding:0.65rem 0.6rem">AMDSM (1912 / 1930) vs. Arquitectura Viva</td>
+            </tr>
+            <tr>
+              <td style="padding:0.65rem 0.6rem" data-i18n="vr.tr8a"><strong>Cartografía 3D urbana actual entregada (referencia de contexto)</strong></td>
+              <td style="padding:0.65rem 0.6rem" data-i18n="vr.tr8b">Archivo entregado <code>Barri_16_MTM_DWG/Barri_16_MTM_DWG.dwg</code> + <code>Llegeix-me.txt</code> (Modelo Urbano 3D multipatch, Barri 16 La Bordeta, Districte 03, AutoCAD DWG R2018 / AC1027, SRS EPSG:25831 en metros).</td>
+              <td style="padding:0.65rem 0.6rem">Ajuntament de Barcelona · Open Data BCN (MTM 3D)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="card-white" style="border-left:5px solid var(--cobalt)">
+        <h4 style="margin:0 0 0.45rem;font-family:var(--font-serif);font-size:1.15rem" data-i18n="vr.noteH">🔬 Criterio de reconstrucción: qué es documental y qué es interpretación didáctica</h4>
+        <p style="margin:0;font-size:0.87rem;color:var(--ink-muted)" data-i18n="vr.noteP">
+          <strong>1) Geometría normalizada del plano de 1912:</strong> el recinto histórico real tenía bordes ligeramente trapezoidales siguiendo C/ Constitució y Gran Via (≈ 350 m en su eje mayor con jardines y anexos perimetrales). Para que el modelo 3D funcione simultáneamente en Realidad Virtual 1:1 y se divida con cortes ortogonales limpios en la maqueta imprimible de <strong>20 placas exactas de 200 × 175 mm (escala 1:200)</strong> y en <strong>1 sola placa (1:1000)</strong>, el núcleo fabril completo se ha regularizado a un rectángulo arquitectónico fiel de <strong>200 × 140 m</strong> respetando las proporciones relativas, las calles de los 5 Continentes, las curvas ferroviarias y la posición de cada nave.<br />
+          <strong>2) Maquinaria interior y tracción ferroviaria mixta:</strong> dado que el plano de 1912 es de planta arquitectónica y el <code>Barri_16_MTM_DWG.dwg</code> recoge solo volúmenes exteriores actuales (formato propietario AC1027), los telares Lancashire, los embarrados aéreos, las calderas Lancashire, las prensas de cilindros y el sistema mixto de tracción ferroviaria (caballo de tiro + vagonetas manuales Decauville dentro del recinto, evitando chispas junto al algodón, y vagones de vía métrica en el apartadero exterior de la Magòria) son una <strong>reconstrucción histórica tipológica</strong> coherente con las fotografías de 1896 del Fondo Fernando Batlló Canadell y la industria algodonera catalana de 1880–1912.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Referencias de digitalización 3D y documentación audiovisual -->
+  <section>
+    <div class="container">
+      <div class="sec-header">
+        <div class="sec-tag" data-i18n="vr.refTag">Documentación Digital y Referencias 3D</div>
+        <h2 data-i18n="vr.refH">Digitalización patrimonial, escaneo láser y archivo audiovisual</h2>
+        <p data-i18n="vr.refP">Además de nuestra reconstrucción histórica 1880–1912, estas referencias técnicas y audiovisuales documentan el estado real de las naves y su transformación contemporánea:</p>
+      </div>
+
+      <div class="roles-grid">
+        <article class="role-card">
+          <span class="role-badge" data-i18n="vr.r1b">Lasergrametría 3D · 2018</span>
+          <h4 data-i18n="vr.r1t">Escaneo Láser de la Nave Central (Captae / BIMSA)</h4>
+          <p data-i18n="vr.r1p">En 2018 la empresa especializada <strong>Captae</strong> digitalizó el interior y exterior de la Nave Central (Bloc 8) mediante <strong>786 estacionamientos</strong> con escáner láser FARO Focus X 330 para generar el modelo BIM de rehabilitación para BIMSA. <a href="https://es.linkedin.com/pulse/10-a%C3%B1os-de-escaneo-l%C3%A1ser-2018-digitalizado-3d-la-nave-ra%C3%BAl-rubio" target="_blank" rel="noopener">Leer artículo de Raúl Rubio ↗</a></p>
+        </article>
+        <article class="role-card">
+          <span class="role-badge" data-i18n="vr.r2b">Cartografía 3D Oficial · Open Data BCN</span>
+          <h4 data-i18n="vr.r2t">Mapa Topogràfic Municipal 3D (Barri 16 · La Bordeta)</h4>
+          <p data-i18n="vr.r2p">El modelo urbano 3D oficial en formato DWG (EPSG:25831) del Ayuntamiento de Barcelona recoge las cotas de terreno y cubierta de las manzanas y naves actuales del barrio 16, complementando el plano histórico de 1912.</p>
+        </article>
+        <article class="role-card">
+          <span class="role-badge" data-i18n="vr.r3b">Archivo Audiovisual · YouTube</span>
+          <h4 data-i18n="vr.r3t">Documentación en vídeo de Can Batlló</h4>
+          <p data-i18n="vr.r3p">Explora testimonios y recorridos visuales del recinto fabril y su patrimonio:
+            <a href="https://www.youtube.com/watch?v=4ULPzrAwUQI" target="_blank" rel="noopener">Vídeo documental 1 ↗</a> ·
+            <a href="https://www.youtube.com/watch?v=uBKUTqhjuSQ" target="_blank" rel="noopener">Vídeo documental 2 ↗</a> ·
+            <a href="https://labarcelonadeantes.com/la-fabrica-textil-de-los-batllo" target="_blank" rel="noopener">Historia de la saga Batlló (La Barcelona de antes) ↗</a>
+          </p>
+        </article>
+        <article class="role-card">
+          <span class="role-badge" data-i18n="vr.r4b">Arquitectura Contemporánea · LaCol</span>
+          <h4 data-i18n="vr.r4t">Cooperativa de Vivienda La Borda (Can Batlló)</h4>
+          <p data-i18n="vr.r4p">Como contraste contemporáneo dentro del propio recinto industrial, la cooperativa <strong>La Borda</strong> (Lacol, 28 viviendas en madera CLT) dialoga hoy con las naves históricas de ladrillo del siglo XIX. <a href="https://arquitecturaviva.com/obras/lacol-arquitectura-cooperativa-la-borda-28-en-barcelona-zs6o2" target="_blank" rel="noopener">Ver ficha en Arquitectura Viva ↗</a></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <div class="page-next-strip">
+    <div class="container page-next-inner">
+      <a class="btn" style="background:#fff;color:var(--ink-dark);border-color:var(--border-light)" href="historia.html" data-i18n="vr.prev">← Historia y Arquitectura</a>
+      <a class="btn btn-primary" href="maqueta-3d.html" data-i18n="vr.next">Siguiente: Maqueta Impresión 3D (Bambu P1S) →</a>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container footer-bottom" style="margin-top:0;border-top:none;padding-top:0">
+      <span data-i18n="vr.foot1">Fábrica Original de Can Batlló (1880–1912) · Visita WebXR PC y Meta Quest</span>
+      <span><a href="vr/visita.html" data-i18n="vr.foot2">Entrar directamente en VR →</a></span>
+    </div>
+  </footer>
+
+  <script src="i18n_ca.js"></script>
+  <script src="i18n_eu.js"></script>
+  <script src="i18n_gl.js"></script>
+  <script src="i18n_en.js"></script>
+  <script src="i18n_engine.js"></script>
+</body>
+</html>

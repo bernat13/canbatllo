@@ -1,0 +1,11 @@
+# Archivos temporales de Python, Netlify CLI y sistema operativo
+__pycache__/
+*.py[cod]
+*$py.class
+.netlify
+.DS_Store
+Thumbs.db
+*~
+*.tmp
+/tmp/
+result.json

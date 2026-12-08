@@ -1,0 +1,47 @@
+name: Desplegar web_publica en Netlify
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "web_publica/**"
+      - "netlify.toml"
+  workflow_dispatch:
+
+concurrency:
+  group: netlify-deploy-production
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    name: Publicar web_publica en Netlify (canbatllo)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar solo web_publica (sparse checkout rápido)
+        uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            web_publica
+          sparse-checkout-cone-mode: true
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Desplegar web_publica en producción (Netlify CLI)
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+          NETLIFY_SITE_ID: 891992e2-a2d5-4d91-92a3-8b2073e12ffb
+        run: |
+          if [ -z "$NETLIFY_AUTH_TOKEN" ]; then
+            echo "::error::Falta el secreto NETLIFY_AUTH_TOKEN en Settings > Secrets and variables > Actions."
+            exit 1
+          fi
+          npx --yes netlify-cli deploy \
+            --prod \
+            --dir=web_publica \
+            --site="$NETLIFY_SITE_ID" \
+            --message="Deploy desde GitHub Actions (${GITHUB_SHA::7})"

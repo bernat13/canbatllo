@@ -1,0 +1,843 @@
+{
+  "proyecto": "Fábrica Original de Can Batlló (1880–1912) · Impresión 3D Multicolor",
+  "impresora_objetivo": "Bambu Lab P1S + AMS (256 × 256 × 256 mm)",
+  "escala_mesa_grande": "1:200 (100,0 × 70,0 × 17,5 cm · 20 placas 5×4)",
+  "escala_compacta_demo": "1:1000 (20,0 × 14,0 × 3,7 cm · 1 sola placa)",
+  "paleta_pla_8_colores": {
+    "1": {
+      "nombre": "Ladrillo_Catalan",
+      "hex": "#A64B38"
+    },
+    "2": {
+      "nombre": "Teja_Pizarra",
+      "hex": "#3B3E42"
+    },
+    "3": {
+      "nombre": "Piedra_Montjuic",
+      "hex": "#C9B99F"
+    },
+    "4": {
+      "nombre": "Blanco_Encalado",
+      "hex": "#ECE8DF"
+    },
+    "5": {
+      "nombre": "Hierro_Forjado",
+      "hex": "#242930"
+    },
+    "6": {
+      "nombre": "Pavimento_Adoquin",
+      "hex": "#8E887E"
+    },
+    "7": {
+      "nombre": "Azul_Vidrio_Agua",
+      "hex": "#3A7FA8"
+    },
+    "8": {
+      "nombre": "Verde_Horts",
+      "hex": "#3F704D"
+    }
+  },
+  "placas_cerradas": [
+    {
+      "pieza": "cerrada_F1_C1",
+      "triangulos": 4670,
+      "dims_mm": [
+        200.0,
+        175.0,
+        68.8
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua",
+        "Verde_Horts"
+      ],
+      "gramos_pla_est": 449.8,
+      "horas_est": 18.14
+    },
+    {
+      "pieza": "cerrada_F1_C2",
+      "triangulos": 2508,
+      "dims_mm": [
+        200.0,
+        175.0,
+        58.9
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua",
+        "Verde_Horts"
+      ],
+      "gramos_pla_est": 389.1,
+      "horas_est": 15.81
+    },
+    {
+      "pieza": "cerrada_F1_C3",
+      "triangulos": 3123,
+      "dims_mm": [
+        200.0,
+        175.0,
+        65.0
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua",
+        "Verde_Horts"
+      ],
+      "gramos_pla_est": 426.4,
+      "horas_est": 17.24
+    },
+    {
+      "pieza": "cerrada_F1_C4",
+      "triangulos": 1882,
+      "dims_mm": [
+        200.0,
+        175.0,
+        66.5
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua",
+        "Verde_Horts"
+      ],
+      "gramos_pla_est": 435.6,
+      "horas_est": 17.59
+    },
+    {
+      "pieza": "cerrada_F1_C5",
+      "triangulos": 1230,
+      "dims_mm": [
+        200.0,
+        175.0,
+        49.7
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua",
+        "Verde_Horts"
+      ],
+      "gramos_pla_est": 333.2,
+      "horas_est": 13.66
+    },
+    {
+      "pieza": "cerrada_F2_C1",
+      "triangulos": 8081,
+      "dims_mm": [
+        200.0,
+        175.0,
+        106.5
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 678.6,
+      "horas_est": 26.94
+    },
+    {
+      "pieza": "cerrada_F2_C2",
+      "triangulos": 5722,
+      "dims_mm": [
+        200.0,
+        175.0,
+        106.5
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 678.6,
+      "horas_est": 26.94
+    },
+    {
+      "pieza": "cerrada_F2_C3",
+      "triangulos": 6085,
+      "dims_mm": [
+        200.0,
+        175.0,
+        106.5
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 678.6,
+      "horas_est": 26.94
+    },
+    {
+      "pieza": "cerrada_F2_C4",
+      "triangulos": 7657,
+      "dims_mm": [
+        200.0,
+        175.0,
+        186.0
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 1161.6,
+      "horas_est": 45.52
+    },
+    {
+      "pieza": "cerrada_F2_C5",
+      "triangulos": 4564,
+      "dims_mm": [
+        200.0,
+        175.0,
+        77.0
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 499.4,
+      "horas_est": 20.05
+    },
+    {
+      "pieza": "cerrada_F3_C1",
+      "triangulos": 5873,
+      "dims_mm": [
+        200.0,
+        175.0,
+        103.9
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 662.7,
+      "horas_est": 26.33
+    },
+    {
+      "pieza": "cerrada_F3_C2",
+      "triangulos": 6338,
+      "dims_mm": [
+        200.0,
+        175.0,
+        103.9
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 662.7,
+      "horas_est": 26.33
+    },
+    {
+      "pieza": "cerrada_F3_C3",
+      "triangulos": 6210,
+      "dims_mm": [
+        200.0,
+        175.0,
+        103.9
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 662.7,
+      "horas_est": 26.33
+    },
+    {
+      "pieza": "cerrada_F3_C4",
+      "triangulos": 7828,
+      "dims_mm": [
+        200.0,
+        175.0,
+        103.9
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 662.7,
+      "horas_est": 26.33
+    },
+    {
+      "pieza": "cerrada_F3_C5",
+      "triangulos": 3684,
+      "dims_mm": [
+        200.0,
+        175.0,
+        77.0
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 499.4,
+      "horas_est": 20.05
+    },
+    {
+      "pieza": "cerrada_F4_C1",
+      "triangulos": 7174,
+      "dims_mm": [
+        200.0,
+        175.0,
+        74.0
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 476.6,
+      "horas_est": 19.05
+    },
+    {
+      "pieza": "cerrada_F4_C2",
+      "triangulos": 4285,
+      "dims_mm": [
+        200.0,
+        175.0,
+        74.0
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 476.6,
+      "horas_est": 19.05
+    },
+    {
+      "pieza": "cerrada_F4_C3",
+      "triangulos": 4675,
+      "dims_mm": [
+        200.0,
+        175.0,
+        74.0
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 481.1,
+      "horas_est": 19.34
+    },
+    {
+      "pieza": "cerrada_F4_C4",
+      "triangulos": 5517,
+      "dims_mm": [
+        200.0,
+        175.0,
+        61.5
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 405.2,
+      "horas_est": 16.42
+    },
+    {
+      "pieza": "cerrada_F4_C5",
+      "triangulos": 3982,
+      "dims_mm": [
+        200.0,
+        175.0,
+        87.0
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 555.6,
+      "horas_est": 22.09
+    }
+  ],
+  "placas_abiertas": [
+    {
+      "pieza": "abierta_F2_C2",
+      "triangulos": 5402,
+      "dims_mm": [
+        200.0,
+        175.0,
+        74.6
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 484.8,
+      "horas_est": 19.49
+    },
+    {
+      "pieza": "abierta_F2_C3",
+      "triangulos": 5758,
+      "dims_mm": [
+        200.0,
+        175.0,
+        74.6
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 484.8,
+      "horas_est": 19.49
+    },
+    {
+      "pieza": "abierta_F2_C4",
+      "triangulos": 7366,
+      "dims_mm": [
+        200.0,
+        175.0,
+        186.0
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 1161.6,
+      "horas_est": 45.52
+    },
+    {
+      "pieza": "abierta_F2_C5",
+      "triangulos": 4317,
+      "dims_mm": [
+        200.0,
+        175.0,
+        74.0
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 476.6,
+      "horas_est": 19.05
+    },
+    {
+      "pieza": "abierta_F3_C2",
+      "triangulos": 6186,
+      "dims_mm": [
+        200.0,
+        175.0,
+        74.6
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 484.8,
+      "horas_est": 19.49
+    },
+    {
+      "pieza": "abierta_F3_C3",
+      "triangulos": 5914,
+      "dims_mm": [
+        200.0,
+        175.0,
+        74.6
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 484.8,
+      "horas_est": 19.49
+    },
+    {
+      "pieza": "abierta_F3_C4",
+      "triangulos": 7446,
+      "dims_mm": [
+        200.0,
+        175.0,
+        101.0
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 645.2,
+      "horas_est": 25.66
+    },
+    {
+      "pieza": "abierta_F3_C5",
+      "triangulos": 3450,
+      "dims_mm": [
+        200.0,
+        175.0,
+        74.0
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 476.6,
+      "horas_est": 19.05
+    }
+  ],
+  "tejados_y_especiales": [
+    {
+      "pieza": "tejado_NauCentral_Bloc8_tramo1",
+      "triangulos": 257,
+      "dims_mm": [
+        185.0,
+        138.0,
+        33.8
+      ],
+      "colores": [
+        "Teja_Pizarra",
+        "Hierro_Forjado",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 163.0,
+      "horas_est": 6.63
+    },
+    {
+      "pieza": "tejado_NauCentral_Bloc8_tramo2",
+      "triangulos": 287,
+      "dims_mm": [
+        180.0,
+        138.0,
+        33.8
+      ],
+      "colores": [
+        "Teja_Pizarra",
+        "Hierro_Forjado",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 159.0,
+      "horas_est": 6.48
+    },
+    {
+      "pieza": "tejado_NauCentral_Bloc8_tramo3",
+      "triangulos": 257,
+      "dims_mm": [
+        185.0,
+        138.0,
+        33.8
+      ],
+      "colores": [
+        "Teja_Pizarra",
+        "Hierro_Forjado",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 163.0,
+      "horas_est": 6.63
+    },
+    {
+      "pieza": "tejado_Bloc11_tramo1",
+      "triangulos": 56,
+      "dims_mm": [
+        135.0,
+        102.7,
+        20.6
+      ],
+      "colores": [
+        "Teja_Pizarra"
+      ],
+      "gramos_pla_est": 54.1,
+      "horas_est": 2.2
+    },
+    {
+      "pieza": "tejado_Bloc11_tramo2",
+      "triangulos": 42,
+      "dims_mm": [
+        102.0,
+        102.7,
+        20.6
+      ],
+      "colores": [
+        "Teja_Pizarra"
+      ],
+      "gramos_pla_est": 42.0,
+      "horas_est": 1.74
+    },
+    {
+      "pieza": "tejado_Bloc4_Sheds_tramo1",
+      "triangulos": 137,
+      "dims_mm": [
+        125.0,
+        132.5,
+        14.4
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Hierro_Forjado",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 59.4,
+      "horas_est": 2.76
+    },
+    {
+      "pieza": "tejado_Bloc4_Sheds_tramo2",
+      "triangulos": 193,
+      "dims_mm": [
+        140.0,
+        132.5,
+        14.4
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Hierro_Forjado",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 64.4,
+      "horas_est": 2.96
+    },
+    {
+      "pieza": "tejado_NauGranVia_tramo1",
+      "triangulos": 235,
+      "dims_mm": [
+        168.9,
+        167.0,
+        21.8
+      ],
+      "colores": [
+        "Teja_Pizarra",
+        "Hierro_Forjado"
+      ],
+      "gramos_pla_est": 115.5,
+      "horas_est": 4.68
+    },
+    {
+      "pieza": "tejado_NauGranVia_tramo2",
+      "triangulos": 233,
+      "dims_mm": [
+        168.9,
+        167.0,
+        21.8
+      ],
+      "colores": [
+        "Teja_Pizarra",
+        "Hierro_Forjado"
+      ],
+      "gramos_pla_est": 115.5,
+      "horas_est": 4.68
+    },
+    {
+      "pieza": "tejado_Calderas_Vapor",
+      "triangulos": 50,
+      "dims_mm": [
+        94.0,
+        60.3,
+        18.1
+      ],
+      "colores": [
+        "Teja_Pizarra",
+        "Hierro_Forjado"
+      ],
+      "gramos_pla_est": 26.8,
+      "horas_est": 1.27
+    },
+    {
+      "pieza": "telar_historico_algodon_1_50",
+      "triangulos": 192,
+      "dims_mm": [
+        76.0,
+        44.0,
+        41.0
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin"
+      ],
+      "gramos_pla_est": 46.3,
+      "horas_est": 2.38
+    }
+  ],
+  "maqueta_compacta_demo": [
+    {
+      "pieza": "CanBatllo_1_1000_Completa_Cerrada",
+      "triangulos": 83936,
+      "dims_mm": [
+        200.0,
+        140.0,
+        37.2
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua",
+        "Verde_Horts"
+      ],
+      "gramos_pla_est": 216.8,
+      "horas_est": 9.3
+    },
+    {
+      "pieza": "CanBatllo_1_1000_Base_Abierta",
+      "triangulos": 82280,
+      "dims_mm": [
+        200.0,
+        140.0,
+        37.2
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Piedra_Montjuic",
+        "Blanco_Encalado",
+        "Hierro_Forjado",
+        "Pavimento_Adoquin",
+        "Azul_Vidrio_Agua",
+        "Verde_Horts"
+      ],
+      "gramos_pla_est": 216.8,
+      "horas_est": 9.3
+    },
+    {
+      "pieza": "CanBatllo_1_1000_Tejados_Desmontables",
+      "triangulos": 1656,
+      "dims_mm": [
+        185.9,
+        121.0,
+        14.4
+      ],
+      "colores": [
+        "Ladrillo_Catalan",
+        "Teja_Pizarra",
+        "Hierro_Forjado",
+        "Azul_Vidrio_Agua"
+      ],
+      "gramos_pla_est": 74.3,
+      "horas_est": 3.34
+    }
+  ],
+  "resumen": {
+    "total_placas_1_200_cerrada": 20,
+    "total_placas_1_200_abierta": 8,
+    "total_tejados_y_especiales": 11,
+    "gramos_pla_1_200_cerrada": 11276.2,
+    "horas_1_200_cerrada": 450.2,
+    "gramos_pla_1_1000_demo": 216.8
+  }
+}

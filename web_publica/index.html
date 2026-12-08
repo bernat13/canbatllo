@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fábrica Original de Can Batlló (1880–1912) · Historia, Modelado 3D y Realidad Virtual</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta name="description" content="Reconstrucción histórica 3D, visita en Realidad Virtual (Meta Quest WebXR) y maqueta imprimible multicolor de la antigua fábrica textil de Can Batlló en La Bordeta, Barcelona." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&family=Playfair+Display:ital,wght@0,700;1,600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body data-i18n-title="home.pageTitle">
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="index.html">
+        <div class="brand-badge">🏭</div>
+        <div class="brand-text">
+          <span class="brand-title" data-i18n="common.brandTitle">Can Batlló · Historia y 3D</span>
+          <span class="brand-sub" data-i18n="common.brandSub">La Bordeta · Sants-Montjuïc, Barcelona</span>
+        </div>
+      </a>
+      <nav class="nav-links" aria-label="Secciones del proyecto">
+        <a href="index.html" class="active" data-i18n="common.navHome">Inicio</a>
+        <a href="historia.html" data-i18n="common.navHistory">Historia</a>
+        <a href="realidad-virtual.html" data-i18n="common.navVr">Realidad Virtual</a>
+        <a href="maqueta-3d.html" data-i18n="common.navModel">Maqueta 3D</a>
+        <a href="tests.html" data-i18n="common.navTests">Tests</a>
+        <a href="ruta-memoria.html" data-i18n="common.navRoute">Ruta y Memoria</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="home-hero">
+    <div class="container">
+      <div class="home-hero-grid">
+        <div>
+          <span class="eyebrow" data-i18n="home.eyebrow">Patrimonio Industrial de Barcelona · Historia, Modelado 3D y VR</span>
+          <h1 data-i18n="home.h1">Reviviendo la <em>Fábrica Original de Can Batlló</em> (1880–1912)</h1>
+          <p class="hero-lead" data-i18n="home.lead">
+            En el corazón de <strong>La Bordeta (Sants-Montjuïc)</strong>, la fábrica textil de <strong>Joan Batlló</strong>
+            ocupó 8 hectáreas —una quinta parte del barrio— con 700 telares, una chimenea de 35 metros y sus propias calles
+            bautizadas como los cinco continentes. Este proyecto reconstruye el recinto histórico a escala 1:1 para recorrerlo en
+            <strong>Realidad Virtual (PC y Meta Quest)</strong> y fabricarlo en <strong>impresión 3D multicolor</strong>.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="historia.html" data-i18n="home.ctaHistory">📖 Descubrir su Historia</a>
+            <a class="btn btn-blue" href="vr/visita.html" data-i18n="home.ctaVr">🥽 Entrar en la Visita VR 1:1</a>
+            <a class="btn btn-secondary" href="maqueta-3d.html" data-i18n="home.ctaModel">🖨️ Maqueta 3D (Bambu P1S)</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <img src="assets/img/render_aerea_3d.jpg" alt="Vista aérea 3D de la reconstrucción arquitectónica de la fábrica original de Can Batlló (1880-1912)" />
+          <div class="hero-caption">
+            <span data-i18n="home.cap1">Reconstrucción 1:1 del plano histórico de 1912 (200 × 140 m)</span>
+            <span data-i18n="home.cap2">GLB WebXR + STL / 3MF Multicolor</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-strip">
+        <div class="stat-box">
+          <div class="stat-num">1880–1964</div>
+          <div class="stat-lbl" data-i18n="home.stat1">84 años de hilados, tejidos y estampados de algodón</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num">8 ha (20 %)</div>
+          <div class="stat-lbl" data-i18n="home.stat2">Ocupaba una quinta parte del barrio de La Bordeta</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" data-i18n="home.stat3num">700 telares</div>
+          <div class="stat-lbl" data-i18n="home.stat3">Hasta 2.000 obreros · 80 % de las solteras del barrio</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" data-i18n="home.stat4num">35 metros</div>
+          <div class="stat-lbl" data-i18n="home.stat4">Chimenea de ladrillo de la central de vapor y electricidad</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-num" data-i18n="home.stat5num">11 Jun 2011</div>
+          <div class="stat-lbl" data-i18n="home.stat5">«Tic-Tac Can Batlló» y recuperación vecinal del Bloc 11</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Mosaico documental histórico -->
+  <section>
+    <div class="container">
+      <div class="sec-header">
+        <div class="sec-tag" data-i18n="home.docTag">Documentación Primaria · Inventari de Can Batlló (2013)</div>
+        <h2 data-i18n="home.docTitle">Del archivo histórico a la reconstrucción 3D fiel</h2>
+        <p data-i18n="home.docSub">
+          Nuestra reconstrucción tridimensional parte directamente del <strong>plano de Planta Baja de 1912 a escala 1:500</strong>
+          (<em>Sobrinos de Juan Batlló</em>), la fotografía aérea de los años 30 y las imágenes de archivo conservadas en el
+          <em>Inventari de Can Batlló</em> (LaCol / Secretariat d'Entitats de Sants, Hostafrancs i la Bordeta).
+        </p>
+      </div>
+
+      <div class="photo-mosaic">
+        <figure class="mosaic-card">
+          <img src="assets/img/plano_1912_can_batllo.jpg" alt="Plano histórico Planta Baja de Sobrinos de Juan Batlló de 1912 a escala 1:500" />
+          <figcaption class="mosaic-caption">
+            <strong data-i18n="home.m1t">Plano Histórico de 1912 (Escala 1:500)</strong>
+            <span data-i18n="home.m1s">Muestra las naves, la vía férrea interior, las Calles de los 5 Continentes y los huertos junto al Canal de la Infanta.</span>
+          </figcaption>
+        </figure>
+        <figure class="mosaic-card">
+          <img src="assets/img/foto_aerea_1930.jpg" alt="Fotografía aérea histórica de la fábrica original de Can Batlló en los años 1930" />
+          <figcaption class="mosaic-caption">
+            <strong data-i18n="home.m2t">Vista Aérea de los años 1930</strong>
+            <span data-i18n="home.m2s">La Gran Nau Central con linterna cenital, la chimenea de 35 m, la nave gemela de Gran Via y los huertos de Can Mangala.</span>
+          </figcaption>
+        </figure>
+        <figure class="mosaic-card">
+          <img src="assets/img/foto_obreras_1963.jpg" alt="Trabajadoras textiles de Can Batlló en la calle interior de la fábrica en 1963" />
+          <figcaption class="mosaic-caption">
+            <strong data-i18n="home.m3t">Memoria Obrera y Femenina (1963)</strong>
+            <span data-i18n="home.m3s">El 80 % de las mujeres solteras de La Bordeta trabajaban en 1953 entre los telares y naves de ladrillo visto.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Secciones del portal -->
+  <section class="alt">
+    <div class="container">
+      <div class="sec-header">
+        <div class="sec-tag" data-i18n="home.expTag">Explora el Proyecto</div>
+        <h2 data-i18n="home.expTitle">Cinco espacios para comprender, recorrer e imprimir Can Batlló</h2>
+        <p data-i18n="home.expSub">
+          Centrado en la <strong>historia industrial y social</strong> y el <strong>modelado 3D patrimonial</strong>: desde el archivo
+          documental y la evolución arquitectónica hasta la visita inmersiva en Meta Quest y la maqueta imprimible multicolor.
+        </p>
+      </div>
+
+      <div class="portal-grid">
+        <a class="portal-card" href="historia.html">
+          <div class="portal-card-media">
+            <img src="assets/img/foto_interior_1896_aprestos.jpg" alt="Interior histórico de Can Batlló en 1896, sección de aprestos y estampados" />
+            <span class="portal-card-tag" data-i18n="home.c1tag">1820 – Hoy</span>
+          </div>
+          <div class="portal-card-body">
+            <h3 data-i18n="home.c1t">Historia y Arquitectura</h3>
+            <p data-i18n="home.c1p">Del Canal de la Infanta (1820) y la saga Batlló (diferenciando Urgell y La Bordeta) hasta las obreras textiles, la colectivización de 1936, la Ciutat dels Oficis y el Bloc 11.</p>
+            <span class="portal-card-cta" data-i18n="home.c1cta">Explorar historia →</span>
+          </div>
+        </a>
+
+        <a class="portal-card" href="realidad-virtual.html">
+          <div class="portal-card-media">
+            <img src="assets/img/render_fachada_chimenea_3d.jpg" alt="Vista 3D de la Calle de América, la chimenea de 35 m y la Gran Nau Central" />
+            <span class="portal-card-tag">PC + Meta Quest</span>
+          </div>
+          <div class="portal-card-body">
+            <h3 data-i18n="home.c2t">Visita Guiada en Realidad Virtual</h3>
+            <p data-i18n="home.c2p">Camina a escala real 1:1 en 5 idiomas eligiendo entre la visita de 1912 (12 paradas) o la recuperación del 11J de 2011 y usos actuales (10 paradas), con telares, modo Rayos X y turno de noche.</p>
+            <span class="portal-card-cta" data-i18n="home.c2cta">Lanzar experiencia VR →</span>
+          </div>
+        </a>
+
+        <a class="portal-card" href="maqueta-3d.html">
+          <div class="portal-card-media">
+            <img src="assets/img/render_corte_interior_3d.jpg" alt="Corte abierto 3D de Can Batlló mostrando telares, columnas de hierro y calderas" />
+            <span class="portal-card-tag" data-i18n="home.c3tag">1:200 y 1:1000</span>
+          </div>
+          <div class="portal-card-body">
+            <h3 data-i18n="home.c3t">Maqueta 3D Imprimible (Bambu P1S)</h3>
+            <p data-i18n="home.c3p">Despiece modular de 20 placas (100 × 70 cm) con cubiertas desmontables en 8 colores PLA, más versión compacta 1:1000 en una sola placa de impresión.</p>
+            <span class="portal-card-cta" data-i18n="home.c3cta">Ver planos y ficheros 3D →</span>
+          </div>
+        </a>
+
+        <a class="portal-card" href="tests.html">
+          <div class="portal-card-media">
+            <img src="assets/img/foto_calle_bloques.jpg" alt="Calle interior entre Bloque Dos y Bloque Ocho de Can Batlló" />
+            <span class="portal-card-tag" data-i18n="home.c4tag">Certificado PDF</span>
+          </div>
+          <div class="portal-card-body">
+            <h3 data-i18n="home.c4t">Tests Interactivos</h3>
+            <p data-i18n="home.c4p">Cuestionarios aleatorios de comprensión histórica por niveles y prueba post-visita VR con generación de certificado imprimible en PDF.</p>
+            <span class="portal-card-cta" data-i18n="home.c4cta">Hacer test →</span>
+          </div>
+        </a>
+
+        <a class="portal-card" href="ruta-memoria.html">
+          <div class="portal-card-media">
+            <img src="assets/img/foto_aerea_sant_medir.jpg" alt="Vista actual de Can Batlló desde el campanario de Sant Medir" />
+            <span class="portal-card-tag">La Bordeta</span>
+          </div>
+          <div class="portal-card-body">
+            <h3 data-i18n="home.c5t">Ruta Patrimonial y Memoria Viva</h3>
+            <p data-i18n="home.c5p">Itinerario a pie desde la estación de la Magòria hasta el Bloc 11, Bloc 8, Bloc 4, La Borda y el antiguo trazado del Canal de la Infanta, con guión de historia oral.</p>
+            <span class="portal-card-cta" data-i18n="home.c5cta">Preparar ruta →</span>
+          </div>
+        </a>
+
+        <a class="portal-card" href="assets/docs/Guion_Visita_Guiada_Can_Batllo.pdf" target="_blank" rel="noopener">
+          <div class="portal-card-media">
+            <img src="assets/img/foto_calle_chimenea.jpg" alt="Calle interior de Can Batlló con la chimenea de 35 metros al fondo" />
+            <span class="portal-card-tag" data-i18n="home.c6tag">PDF Imprimible</span>
+          </div>
+          <div class="portal-card-body">
+            <h3 data-i18n="home.c6t">Guión de Locución de la Visita</h3>
+            <p data-i18n="home.c6p">Documento PDF maquetado con el texto íntegro de las 12 paradas históricas de 1912 para grabar locuciones, preparar clases o seguir la visita guiada VR.</p>
+            <span class="portal-card-cta" data-i18n="home.c6cta">Abrir guión PDF ↗</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container footer-grid">
+      <div>
+        <h4 data-i18n="home.f1t">Fábrica Original de Can Batlló (1880–1912)</h4>
+        <p data-i18n="home.f1p">Proyecto divulgativo y educativo de historia industrial, reconstrucción arquitectónica 3D, Realidad Virtual WebXR e impresión 3D sobre el patrimonio fabril de La Bordeta (Barcelona).</p>
+      </div>
+      <div>
+        <h4 data-i18n="home.f2t">Navegación</h4>
+        <ul>
+          <li><a href="historia.html" data-i18n="home.f2l1">Historia y Arquitectura</a></li>
+          <li><a href="realidad-virtual.html" data-i18n="home.f2l2">Realidad Virtual (Meta Quest)</a></li>
+          <li><a href="maqueta-3d.html" data-i18n="home.f2l3">Maqueta 3D Multicolor</a></li>
+          <li><a href="tests.html" data-i18n="home.f2l4">Tests y Certificado PDF</a></li>
+          <li><a href="ruta-memoria.html" data-i18n="home.f2l5">Ruta y Memoria Viva</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-i18n="home.f3t">Fuentes Documentales</h4>
+        <ul>
+          <li><em>Inventari de Can Batlló</em> (LaCol / Secretariat d'Entitats, 2013)</li>
+          <li>Arxiu Municipal del Districte de Sants-Montjuïc</li>
+          <li>Mapa Topogràfic Municipal 3D (Barri 16 · Open Data BCN)</li>
+          <li data-i18n="home.f3l4">Escaneo láser 3D Nave Central (Captae / BIMSA, 2018)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>La Bordeta · Sants-Montjuïc, Barcelona</span>
+      <span data-i18n="home.fbot">Modelo 3D reconstruido a partir del plano histórico de 1912 (escala 1:500)</span>
+    </div>
+  </footer>
+
+  <script src="i18n_ca.js"></script>
+  <script src="i18n_eu.js"></script>
+  <script src="i18n_gl.js"></script>
+  <script src="i18n_en.js"></script>
+  <script src="i18n_engine.js"></script>
+</body>
+</html>
